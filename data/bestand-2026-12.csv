@@ -1,0 +1,83 @@
+abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe_offen,kapazitaet,zuletzt_gemeldet_utc,status
+2026-12-02T14:54:41Z,nextbike_ms:543355895,Austrasse,6,6,,1,1,12,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,mobility:69715,Bad Ragaz Bahnhof,1,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:637502938,Bahnhof Chur West,8,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:543355936,Bahnhof Felsberg,4,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:584262876,Bahnhof Landquart,3,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:611402893,Bahnhof Malans,4,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417916321,Bahnhof Nord  ,0,11,,1,1,12,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417916629,Bahnhof Süd,5,7,,1,1,12,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:543355845,Bahnhof Wiesental,13,0,,1,1,10,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:584263265,Bahnhof Zizers,4,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:478307351,Bahnhofplatz,4,11,,1,1,16,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,6,0,,1,1,4,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417911802,Brambrüeschbahn,0,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:637502967,Böschenstrasse,4,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417917076,Cadonaustrasse,2,4,,1,1,6,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:541797590,Calanda Felsberg,5,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,mobility:70052,Chur Bahnhof,9,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,mobility:83528,Chur Kleinbruggen,1,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,mobility:70243,Chur Obere Quader,3,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,mobility:84779,Chur Rheinstrasse,1,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,mobility:81290,Chur Ringstrasse / sinergia,2,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,mobility:84977,Chur Sägenstrasse,1,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,mobility:84566,Chur Untere Plessurstrasse,1,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,edrivecarsharing:1248,"Chur, Sennhof",1,,,1,1,,2026-12-02T14:54:32Z,ok
+2026-12-02T14:54:41Z,mobility:70278,Domat / Ems Bahnhof,1,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:611402854,Dorfplatz Malans,4,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:531179983,EHL Passugg,1,5,,1,1,6,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417904746,FHGR Comercialstrasse,7,0,,1,1,6,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,6,2,,1,1,8,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:637502629,Felsenaustrasse ,8,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:508827429,Fontana Spital ,0,7,,1,1,8,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:543355971,Fortuna,10,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:584263090,Forum Ried,2,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417914293,GBC,6,0,,1,1,6,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:531179604,Giacomettistrasse,1,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:637502523,Giacomettistrasse Ost,6,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,sponti:110-861,Grand Resort Bad Ragaz Mitarbeiter,0,1,,1,1,,2026-12-02T14:51:52Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:531180168,Haldenstein,8,3,,1,1,6,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:611402552,Haldenstein Schule,2,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:596097211,Hof Masans,6,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417914652,Kantonsschule Plessur,8,0,,1,1,8,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417910879,Kantonsspital Graubünden,15,0,,1,1,12,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417915048,Karlihof,6,1,,1,1,8,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:416967588,Klinik Waldhaus,6,0,,1,1,6,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:596097533,Kornplatz,0,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:596097121,Kornquader,12,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417911350,Kreuzspital,1,5,,1,1,6,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:596097507,Kurfirsten,2,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:541797442,Lacuna,11,0,,1,1,8,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,mobility:70101,Landquart Bahnhof,3,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,edrivecarsharing:1719,"Landquart, Löserstrasse",1,,,1,1,,2026-12-02T14:54:32Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:596097523,Loestrasse,1,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,mobility:83529,Malans Parkplatz Sägereiareal,1,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:584262919,Markplatz Landquart,1,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,2em_cars:9759,Mercedes Glc43 2022,1,1,,1,1,,2026-06-04T19:45:11Z,ok
+2026-12-02T14:54:41Z,2em_cars:8830,Mercedes sprinter 2015,1,1,,1,1,,2026-06-04T19:45:11Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417915688,Naturmuseum,4,4,,1,1,8,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417916007,Neumühle,1,9,,1,1,10,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:541797499,Ob a Damm,6,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417912208,Obere Au,7,7,,1,1,12,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417913915,Obertor,0,7,,1,1,8,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:584263237,Outlet Landquart,1,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417910525,PHGR Campus,0,7,,1,1,8,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:584263141,Plantahof,13,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417905945,Postplatz,0,12,,1,1,12,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:584262973,Primarschule Landquart,3,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:611402703,Pro Velo GR,3,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:543355750,Pulvermühle,6,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,sponti:110-1564,Ralbau-von Salis Maienfeld #90,1,1,,1,1,,2026-12-02T04:53:21Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:584262949,RhB Ringstrasse,6,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:637502997,Richtstrasse,2,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:611402808,Saluferstrasse,6,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,mobility:69807,Sargans Bahnhof,5,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,mobility:84183,Sargans Gemeindeverwaltung,1,0,,1,1,,2026-12-02T14:50:30Z,ok
+2026-12-02T14:54:41Z,2em_cars:10868,Skoda Octavia 2019,1,1,,1,1,,2026-06-04T19:45:11Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:508827466,Sommeraustrasse,4,4,,1,1,8,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417913038,Stadthaus Chur,3,7,,1,1,10,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:541797537,Turnhalle Felsberg,5,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:611402512,Turnhalle Zizers,6,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:596097490,Werkhof Chur,4,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:584263287,Zizers Bild,6,0,,1,1,,2026-12-02T07:58:16Z,ok
+2026-12-02T14:54:41Z,nextbike_ms:417915385,sinergia,6,5,,1,1,8,2026-12-02T07:58:16Z,ok
