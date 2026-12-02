@@ -1,6 +1,5 @@
 station_id,name,lat,lon,kapazitaet
 nextbike_ms:543355895,Austrasse,46.86307,9.515954,12
-mobility:69715,Bad Ragaz Bahnhof,47.00992,9.50646,
 nextbike_ms:637502938,Bahnhof Chur West,46.848625,9.509576,
 nextbike_ms:543355936,Bahnhof Felsberg,46.84312,9.481472,
 nextbike_ms:584262876,Bahnhof Landquart,46.967045,9.554966,
@@ -15,15 +14,6 @@ nextbike_ms:417911802,Brambrüeschbahn,46.84727,9.524966,
 nextbike_ms:637502967,Böschenstrasse,46.8603,9.546235,
 nextbike_ms:417917076,Cadonaustrasse,46.87213,9.53838,6
 nextbike_ms:541797590,Calanda Felsberg,46.844845,9.48146,
-mobility:70052,Chur Bahnhof,46.85445,9.52944,
-mobility:83528,Chur Kleinbruggen,46.85019,9.51021,
-mobility:70243,Chur Obere Quader,46.85223,9.53439,
-mobility:84779,Chur Rheinstrasse,46.86102,9.51452,
-mobility:81290,Chur Ringstrasse / sinergia,46.84929,9.51552,
-mobility:84977,Chur Sägenstrasse,46.84883,9.52404,
-mobility:84566,Chur Untere Plessurstrasse,46.852,9.52066,
-edrivecarsharing:1248,"Chur, Sennhof",46.849205,9.5344095,
-mobility:70278,Domat / Ems Bahnhof,46.83353,9.45343,
 nextbike_ms:611402854,Dorfplatz Malans,46.982147,9.576451,
 nextbike_ms:531179983,EHL Passugg,46.829876,9.547584,6
 nextbike_ms:417904746,FHGR Comercialstrasse,46.8474,9.50904,6
@@ -35,7 +25,6 @@ nextbike_ms:584263090,Forum Ried,46.957417,9.563447,
 nextbike_ms:417914293,GBC,46.855656,9.523454,6
 nextbike_ms:531179604,Giacomettistrasse,46.859573,9.515827,
 nextbike_ms:637502523,Giacomettistrasse Ost,46.861477,9.519621,
-sponti:110-861,Grand Resort Bad Ragaz Mitarbeiter,46.99882,9.50312,
 nextbike_ms:531180168,Haldenstein,46.877747,9.528856,6
 nextbike_ms:611402552,Haldenstein Schule,46.877552,9.525574,
 nextbike_ms:596097211,Hof Masans,46.87209,9.533916,
@@ -48,13 +37,8 @@ nextbike_ms:596097121,Kornquader,46.846992,9.518845,
 nextbike_ms:417911350,Kreuzspital,46.86062,9.53589,6
 nextbike_ms:596097507,Kurfirsten,46.85751,9.52068,
 nextbike_ms:541797442,Lacuna,46.861347,9.525877,8
-mobility:70101,Landquart Bahnhof,46.968,9.55514,
-edrivecarsharing:1719,"Landquart, Löserstrasse",46.955605,9.560995,
 nextbike_ms:596097523,Loestrasse,46.854187,9.53774,
-mobility:83529,Malans Parkplatz Sägereiareal,46.97825,9.5747,
 nextbike_ms:584262919,Markplatz Landquart,46.96812,9.561992,
-2em_cars:9759,Mercedes Glc43 2022,46.85069,9.521765,
-2em_cars:8830,Mercedes sprinter 2015,46.962933,9.558947,
 nextbike_ms:417915688,Naturmuseum,46.85429,9.53403,8
 nextbike_ms:417916007,Neumühle,46.8566,9.53222,10
 nextbike_ms:541797499,Ob a Damm,46.84333,9.466167,
@@ -67,13 +51,9 @@ nextbike_ms:417905945,Postplatz,46.85065,9.53145,12
 nextbike_ms:584262973,Primarschule Landquart,46.963734,9.558879,
 nextbike_ms:611402703,Pro Velo GR,46.850628,9.534468,
 nextbike_ms:543355750,Pulvermühle,46.852306,9.516746,
-sponti:110-1564,Ralbau-von Salis Maienfeld #90,47.0016,9.5241,
 nextbike_ms:584262949,RhB Ringstrasse,46.96495,9.557364,
 nextbike_ms:637502997,Richtstrasse,46.84575,9.512745,
 nextbike_ms:611402808,Saluferstrasse,46.863136,9.532319,
-mobility:69807,Sargans Bahnhof,47.04585,9.44636,
-mobility:84183,Sargans Gemeindeverwaltung,47.04993,9.43622,
-2em_cars:10868,Skoda Octavia 2019,46.85388,9.534281,
 nextbike_ms:508827466,Sommeraustrasse,46.848015,9.50216,8
 nextbike_ms:417913038,Stadthaus Chur,46.85176,9.5342,10
 nextbike_ms:541797537,Turnhalle Felsberg,46.84444,9.47696,
