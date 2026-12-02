@@ -213,3 +213,24 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-02T20:50:43Z,nextbike_ms:508827466,Sommeraustrasse,1,7,,1,1,8,2026-12-02T20:22:08Z,ok
 2026-12-02T20:50:43Z,nextbike_ms:417913038,Stadthaus Chur,1,8,,1,1,10,2026-12-02T20:22:08Z,ok
 2026-12-02T20:50:43Z,nextbike_ms:611402512,Turnhalle Zizers,8,0,,1,1,,2026-12-02T20:22:08Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:543355895,Austrasse,17,0,,1,1,12,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:637502938,Bahnhof Chur West,10,0,,1,1,,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:543355936,Bahnhof Felsberg,3,0,,1,1,,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:543355845,Bahnhof Wiesental,6,4,,1,1,10,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:478307351,Bahnhofplatz,13,3,,1,1,16,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:417911802,Brambrüeschbahn,12,0,,1,1,,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,3,5,,1,1,8,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:508827429,Fontana Spital ,4,4,,1,1,8,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:531179604,Giacomettistrasse,11,0,,1,1,,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:637502523,Giacomettistrasse Ost,7,0,,1,1,,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:596097211,Hof Masans,7,0,,1,1,,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:417914652,Kantonsschule Plessur,4,3,,1,1,8,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:417910879,Kantonsspital Graubünden,1,11,,1,1,12,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:417911350,Kreuzspital,6,0,,1,1,6,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:417916007,Neumühle,6,4,,1,1,10,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:417913915,Obertor,13,0,,1,1,8,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:417905945,Postplatz,2,10,,1,1,12,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:584262973,Primarschule Landquart,6,0,,1,1,,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:543355750,Pulvermühle,3,0,,1,1,,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:417913038,Stadthaus Chur,2,8,,1,1,10,2026-12-02T22:27:12Z,ok
+2026-12-02T22:32:44Z,nextbike_ms:417915385,sinergia,1,7,,1,1,8,2026-12-02T22:27:12Z,ok
