@@ -14,6 +14,8 @@ Nur Standardbibliothek, laeuft mit jedem Python 3.8+. Alle Zeiten in UTC.
 Einstellungen ueber Umgebungsvariablen (alle optional):
   GBFS_URL   eine oder mehrere Discovery-URLs (gbfs.json), durch Komma getrennt, werden zuerst probiert
   BBOX       lat_min,lon_min,lat_max,lon_max (Standard: Raum Chur - Landquart - Felsberg - Passugg)
+  ID_PREFIX  nur Stationen, deren ID so beginnt (Standard: nextbike, damit Carsharing-Autos aus dem nationalen
+             Sammel-Feed wegfallen); gibt es zu wenige solche Stationen, wird nicht gefiltert
   DATA_DIR   Ausgabeordner (Standard: data)
   LOGGER_NOW Zeitstempel fuer Tests (ISO, z. B. 2026-12-02T10:00:00Z)
 """
@@ -29,12 +31,13 @@ import urllib.request
 UA = 'inviaBikeShare-logger/1.0 (+https://github.com/provelogr/inviaBikeShare)'
 DATA = os.environ.get('DATA_DIR', 'data')
 BBOX = tuple(float(x) for x in os.environ.get('BBOX', '46.78,9.42,47.05,9.66').split(','))
+ID_PREFIX = os.environ.get('ID_PREFIX', 'nextbike')
 MIN_STATIONS = 8            # so viele Stationen muessen im Suchgebiet liegen, damit der Feed als richtig gilt
 HEARTBEAT_MIN = 55          # Minuten zwischen zwei Lebenszeichen
 CANDIDATES = [
-    'https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_ch/gbfs.json',
+    'https://sharedmobility.ch/gbfs.json',      # nationaler Sammel-Feed, funktioniert (Test vom 02.12.2026)
     'https://sharedmobility.ch/v2/gbfs',
-    'https://sharedmobility.ch/gbfs.json',
+    'https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_ch/gbfs.json',
 ]
 DIAG = []
 
@@ -152,6 +155,10 @@ def fetch_source(disc_url):
     if 'station_information' not in feeds or 'station_status' not in feeds:
         raise RuntimeError('Discovery ohne station_information/station_status, gefunden: %s' % sorted(feeds))
     st = stations_in_area(get_json(feeds['station_information']))
+    if ID_PREFIX:
+        only = {k: v for k, v in st.items() if k.startswith(ID_PREFIX)}
+        if len(only) >= MIN_STATIONS:
+            st = only
     if len(st) < MIN_STATIONS:
         raise RuntimeError('nur %d Stationen im Suchgebiet %s (erwartet mindestens %d)' % (len(st), BBOX, MIN_STATIONS))
     status = {}
