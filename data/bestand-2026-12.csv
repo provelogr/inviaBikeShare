@@ -244,3 +244,9 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-03T00:32:14Z,nextbike_ms:417913915,Obertor,12,0,,1,1,8,2026-12-03T00:30:09Z,ok
 2026-12-03T00:32:14Z,nextbike_ms:417905945,Postplatz,3,9,,1,1,12,2026-12-03T00:30:09Z,ok
 2026-12-03T00:32:14Z,nextbike_ms:417915385,sinergia,2,6,,1,1,8,2026-12-03T00:30:09Z,ok
+2026-12-03T03:09:11Z,nextbike_ms:417916321,Bahnhof Nord  ,6,5,,1,1,12,2026-12-03T03:00:42Z,ok
+2026-12-03T03:09:11Z,nextbike_ms:417916629,Bahnhof Süd,9,1,,1,1,12,2026-12-03T03:00:42Z,ok
+2026-12-03T03:09:11Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,3,5,,1,1,8,2026-12-03T03:00:42Z,ok
+2026-12-03T03:09:11Z,nextbike_ms:417911350,Kreuzspital,5,1,,1,1,6,2026-12-03T03:00:42Z,ok
+2026-12-03T03:09:11Z,nextbike_ms:417913915,Obertor,13,0,,1,1,8,2026-12-03T03:00:42Z,ok
+2026-12-03T03:09:11Z,nextbike_ms:543355750,Pulvermühle,4,0,,1,1,,2026-12-03T03:00:42Z,ok
