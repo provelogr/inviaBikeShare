@@ -250,3 +250,21 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-03T03:09:11Z,nextbike_ms:417911350,Kreuzspital,5,1,,1,1,6,2026-12-03T03:00:42Z,ok
 2026-12-03T03:09:11Z,nextbike_ms:417913915,Obertor,13,0,,1,1,8,2026-12-03T03:00:42Z,ok
 2026-12-03T03:09:11Z,nextbike_ms:543355750,Pulvermühle,4,0,,1,1,,2026-12-03T03:00:42Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:543355895,Austrasse,14,0,,1,1,12,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:637502938,Bahnhof Chur West,9,0,,1,1,,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:543355936,Bahnhof Felsberg,4,0,,1,1,,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:417916321,Bahnhof Nord  ,11,0,,1,1,12,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:543355845,Bahnhof Wiesental,6,4,,1,1,10,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:417911802,Brambrüeschbahn,13,0,,1,1,,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:417904746,FHGR Comercialstrasse,1,5,,1,1,6,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,4,4,,1,1,8,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:611402552,Haldenstein Schule,4,0,,1,1,,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:596097211,Hof Masans,6,0,,1,1,,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:596097507,Kurfirsten,2,0,,1,1,,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:541797442,Lacuna,12,0,,1,1,8,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:417916007,Neumühle,3,4,,1,1,10,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:417913915,Obertor,12,0,,1,1,8,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:543355750,Pulvermühle,3,0,,1,1,,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:611402808,Saluferstrasse,8,0,,1,1,,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:417913038,Stadthaus Chur,4,7,,1,1,10,2026-12-03T05:09:32Z,ok
+2026-12-03T05:20:06Z,nextbike_ms:541797537,Turnhalle Felsberg,5,0,,1,1,,2026-12-03T05:09:32Z,ok
