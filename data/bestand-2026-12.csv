@@ -457,3 +457,21 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-04T16:49:29Z,nextbike_ms:596097490,Werkhof Chur,4,0,,1,1,,2026-12-04T16:43:27Z,ok
 2026-12-04T16:49:29Z,nextbike_ms:584263287,Zizers Bild,4,0,,1,1,,2026-12-04T16:43:27Z,ok
 2026-12-04T16:49:29Z,nextbike_ms:417915385,sinergia,0,8,,1,1,8,2026-12-04T16:43:27Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:637502938,Bahnhof Chur West,3,0,,1,1,,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,4,0,,1,1,4,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:417911802,Brambrüeschbahn,6,0,,1,1,,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:417904746,FHGR Comercialstrasse,10,0,,1,1,6,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:611402552,Haldenstein Schule,8,0,,1,1,,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:596097211,Hof Masans,3,0,,1,1,,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:417914652,Kantonsschule Plessur,2,5,,1,1,8,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:417910879,Kantonsspital Graubünden,1,10,,1,1,12,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:417911350,Kreuzspital,2,4,,1,1,6,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:596097507,Kurfirsten,8,0,,1,1,,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:541797442,Lacuna,5,3,,1,1,8,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:417916007,Neumühle,0,9,,1,1,10,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:541797499,Ob a Damm,9,0,,1,1,,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:417912208,Obere Au,10,5,,1,1,12,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:417913915,Obertor,1,5,,1,1,8,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:417910525,PHGR Campus,3,5,,1,1,8,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:417905945,Postplatz,5,6,,1,1,12,2026-12-04T17:01:44Z,ok
+2026-12-04T17:47:12Z,nextbike_ms:417913038,Stadthaus Chur,2,8,,1,1,10,2026-12-04T17:01:44Z,ok
