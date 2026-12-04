@@ -409,3 +409,51 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-04T10:24:12Z,nextbike_ms:541797537,Turnhalle Felsberg,5,0,,1,1,,2026-12-04T09:32:21Z,ok
 2026-12-04T10:24:12Z,nextbike_ms:596097490,Werkhof Chur,5,0,,1,1,,2026-12-04T09:32:21Z,ok
 2026-12-04T10:24:12Z,nextbike_ms:417915385,sinergia,5,5,,1,1,8,2026-12-04T09:32:21Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:543355895,Austrasse,6,6,,1,1,12,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:637502938,Bahnhof Chur West,2,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:543355936,Bahnhof Felsberg,3,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:584262876,Bahnhof Landquart,11,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:611402893,Bahnhof Malans,4,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417916321,Bahnhof Nord  ,24,0,,1,1,12,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417916629,Bahnhof Süd,15,0,,1,1,12,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:543355845,Bahnhof Wiesental,10,0,,1,1,10,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:584263265,Bahnhof Zizers,9,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:478307351,Bahnhofplatz,21,0,,1,1,16,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,5,0,,1,1,4,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417917076,Cadonaustrasse,3,3,,1,1,6,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:541797590,Calanda Felsberg,8,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:611402854,Dorfplatz Malans,8,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,2,6,,1,1,8,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:637502629,Felsenaustrasse ,4,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:508827429,Fontana Spital ,1,7,,1,1,8,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:584263090,Forum Ried,0,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417914293,GBC,2,2,,1,1,6,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:531179604,Giacomettistrasse,3,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:637502523,Giacomettistrasse Ost,8,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:531180168,Haldenstein,6,5,,1,1,6,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:611402552,Haldenstein Schule,7,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:596097211,Hof Masans,2,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417914652,Kantonsschule Plessur,3,5,,1,1,8,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417910879,Kantonsspital Graubünden,0,11,,1,1,12,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417915048,Karlihof,1,7,,1,1,8,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:416967588,Klinik Waldhaus,2,4,,1,1,6,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:596097121,Kornquader,3,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417911350,Kreuzspital,0,6,,1,1,6,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:596097507,Kurfirsten,7,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:596097523,Loestrasse,1,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417916007,Neumühle,2,8,,1,1,10,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417913915,Obertor,4,4,,1,1,8,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:584263237,Outlet Landquart,3,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417910525,PHGR Campus,2,6,,1,1,8,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:584263141,Plantahof,5,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417905945,Postplatz,4,6,,1,1,12,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:584262973,Primarschule Landquart,0,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:611402703,Pro Velo GR,2,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:543355750,Pulvermühle,1,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:637502997,Richtstrasse,3,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:508827466,Sommeraustrasse,6,2,,1,1,8,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417913038,Stadthaus Chur,3,8,,1,1,10,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:541797537,Turnhalle Felsberg,7,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:596097490,Werkhof Chur,4,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:584263287,Zizers Bild,4,0,,1,1,,2026-12-04T16:43:27Z,ok
+2026-12-04T16:49:29Z,nextbike_ms:417915385,sinergia,0,8,,1,1,8,2026-12-04T16:43:27Z,ok
