@@ -475,3 +475,29 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-04T17:47:12Z,nextbike_ms:417910525,PHGR Campus,3,5,,1,1,8,2026-12-04T17:01:44Z,ok
 2026-12-04T17:47:12Z,nextbike_ms:417905945,Postplatz,5,6,,1,1,12,2026-12-04T17:01:44Z,ok
 2026-12-04T17:47:12Z,nextbike_ms:417913038,Stadthaus Chur,2,8,,1,1,10,2026-12-04T17:01:44Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:543355895,Austrasse,9,3,,1,1,12,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:637502938,Bahnhof Chur West,2,0,,1,1,,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417916321,Bahnhof Nord  ,16,0,,1,1,12,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417916629,Bahnhof Süd,18,0,,1,1,12,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417911802,Brambrüeschbahn,9,0,,1,1,,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417904746,FHGR Comercialstrasse,7,0,,1,1,6,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,1,7,,1,1,8,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:508827429,Fontana Spital ,4,4,,1,1,8,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:531179604,Giacomettistrasse,4,0,,1,1,,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:637502523,Giacomettistrasse Ost,10,0,,1,1,,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:611402552,Haldenstein Schule,6,0,,1,1,,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:596097211,Hof Masans,5,0,,1,1,,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417914652,Kantonsschule Plessur,2,6,,1,1,8,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417910879,Kantonsspital Graubünden,2,9,,1,1,12,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:416967588,Klinik Waldhaus,1,5,,1,1,6,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:596097121,Kornquader,2,0,,1,1,,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417911350,Kreuzspital,3,3,,1,1,6,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:596097507,Kurfirsten,7,0,,1,1,,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:541797442,Lacuna,7,1,,1,1,8,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417916007,Neumühle,0,10,,1,1,10,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417912208,Obere Au,16,5,,1,1,12,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417913915,Obertor,2,6,,1,1,8,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417910525,PHGR Campus,2,6,,1,1,8,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:417905945,Postplatz,6,5,,1,1,12,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:611402808,Saluferstrasse,4,0,,1,1,,2026-12-04T18:06:53Z,ok
+2026-12-04T18:45:17Z,nextbike_ms:508827466,Sommeraustrasse,5,3,,1,1,8,2026-12-04T18:06:53Z,ok
