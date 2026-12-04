@@ -548,3 +548,19 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-04T20:42:51Z,nextbike_ms:417913915,Obertor,5,3,,1,1,8,2026-12-04T20:41:17Z,ok
 2026-12-04T20:42:51Z,nextbike_ms:417913038,Stadthaus Chur,3,8,,1,1,10,2026-12-04T20:41:17Z,ok
 2026-12-04T20:42:51Z,nextbike_ms:596097490,Werkhof Chur,3,0,,1,1,,2026-12-04T20:41:17Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:543355895,Austrasse,12,0,,1,1,12,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:637502938,Bahnhof Chur West,4,0,,1,1,,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:417916321,Bahnhof Nord  ,12,0,,1,1,12,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:478307351,Bahnhofplatz,17,0,,1,1,16,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,1,7,,1,1,8,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:508827429,Fontana Spital ,4,3,,1,1,8,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:531179604,Giacomettistrasse,7,0,,1,1,,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:611402552,Haldenstein Schule,7,0,,1,1,,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:596097211,Hof Masans,5,0,,1,1,,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:417915048,Karlihof,0,7,,1,1,8,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:417911350,Kreuzspital,2,4,,1,1,6,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:541797442,Lacuna,7,1,,1,1,8,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:417912208,Obere Au,18,6,,1,1,12,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:417913915,Obertor,6,2,,1,1,8,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:417905945,Postplatz,6,5,,1,1,12,2026-12-04T21:27:06Z,ok
+2026-12-04T21:35:38Z,nextbike_ms:417913038,Stadthaus Chur,2,8,,1,1,10,2026-12-04T21:27:06Z,ok
