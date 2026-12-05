@@ -667,3 +667,25 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-05T12:07:53Z,nextbike_ms:417905945,Postplatz,3,8,,1,1,12,2026-12-05T11:57:51Z,ok
 2026-12-05T12:07:53Z,nextbike_ms:417913038,Stadthaus Chur,0,9,,1,1,10,2026-12-05T11:57:51Z,ok
 2026-12-05T12:07:53Z,nextbike_ms:417915385,sinergia,2,7,,1,1,8,2026-12-05T11:57:51Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:543355895,Austrasse,16,0,,1,1,12,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:637502938,Bahnhof Chur West,5,0,,1,1,,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:417916629,Bahnhof Süd,10,2,,1,1,12,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:543355845,Bahnhof Wiesental,12,0,,1,1,10,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:478307351,Bahnhofplatz,14,2,,1,1,16,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:417911802,Brambrüeschbahn,3,0,,1,1,,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:417904746,FHGR Comercialstrasse,7,0,,1,1,6,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,4,4,,1,1,8,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:508827429,Fontana Spital ,6,2,,1,1,8,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:543355971,Fortuna,4,0,,1,1,,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:611402552,Haldenstein Schule,9,0,,1,1,,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:596097211,Hof Masans,13,0,,1,1,,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:417910879,Kantonsspital Graubünden,10,0,,1,1,12,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:416967588,Klinik Waldhaus,2,4,,1,1,6,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:596097533,Kornplatz,0,0,,1,1,,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:596097507,Kurfirsten,9,0,,1,1,,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:417913915,Obertor,2,6,,1,1,8,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:417910525,PHGR Campus,0,8,,1,1,8,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:543355750,Pulvermühle,2,0,,1,1,,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:637502997,Richtstrasse,4,0,,1,1,,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:611402808,Saluferstrasse,4,0,,1,1,,2026-12-05T13:06:57Z,ok
+2026-12-05T13:09:30Z,nextbike_ms:417913038,Stadthaus Chur,0,10,,1,1,10,2026-12-05T13:06:57Z,ok
