@@ -756,3 +756,13 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-05T16:34:15Z,nextbike_ms:584262973,Primarschule Landquart,1,0,,1,1,,2026-12-05T16:31:17Z,ok
 2026-12-05T16:34:15Z,nextbike_ms:417913038,Stadthaus Chur,3,7,,1,1,10,2026-12-05T16:31:17Z,ok
 2026-12-05T16:34:15Z,nextbike_ms:596097490,Werkhof Chur,3,0,,1,1,,2026-12-05T16:31:17Z,ok
+2026-12-05T17:26:23Z,nextbike_ms:543355895,Austrasse,18,0,,1,1,12,2026-12-05T16:48:36Z,ok
+2026-12-05T17:26:23Z,nextbike_ms:417916629,Bahnhof Süd,11,0,,1,1,12,2026-12-05T16:48:36Z,ok
+2026-12-05T17:26:23Z,nextbike_ms:543355845,Bahnhof Wiesental,10,0,,1,1,10,2026-12-05T16:48:36Z,ok
+2026-12-05T17:26:23Z,nextbike_ms:478307351,Bahnhofplatz,13,3,,1,1,16,2026-12-05T16:48:36Z,ok
+2026-12-05T17:26:23Z,nextbike_ms:417911802,Brambrüeschbahn,0,0,,1,1,,2026-12-05T16:48:36Z,ok
+2026-12-05T17:26:23Z,nextbike_ms:611402854,Dorfplatz Malans,9,0,,1,1,,2026-12-05T16:48:36Z,ok
+2026-12-05T17:26:23Z,nextbike_ms:417910879,Kantonsspital Graubünden,5,4,,1,1,12,2026-12-05T16:48:36Z,ok
+2026-12-05T17:26:23Z,nextbike_ms:417910525,PHGR Campus,1,7,,1,1,8,2026-12-05T16:48:36Z,ok
+2026-12-05T17:26:23Z,nextbike_ms:543355750,Pulvermühle,1,0,,1,1,,2026-12-05T16:48:36Z,ok
+2026-12-05T17:26:23Z,nextbike_ms:417913038,Stadthaus Chur,1,9,,1,1,10,2026-12-05T16:48:36Z,ok
