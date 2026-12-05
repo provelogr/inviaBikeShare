@@ -609,3 +609,33 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-05T00:30:05Z,nextbike_ms:417913915,Obertor,1,7,,1,1,8,2026-12-04T23:47:24Z,ok
 2026-12-05T00:30:05Z,nextbike_ms:417905945,Postplatz,3,8,,1,1,12,2026-12-04T23:47:24Z,ok
 2026-12-05T00:30:05Z,nextbike_ms:637502997,Richtstrasse,4,0,,1,1,,2026-12-04T23:47:24Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:543355895,Austrasse,17,0,,1,1,12,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417916321,Bahnhof Nord  ,2,7,,1,1,12,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417916629,Bahnhof Süd,12,0,,1,1,12,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:543355845,Bahnhof Wiesental,12,0,,1,1,10,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:478307351,Bahnhofplatz,14,1,,1,1,16,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,3,0,,1,1,4,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417911802,Brambrüeschbahn,5,0,,1,1,,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417917076,Cadonaustrasse,4,2,,1,1,6,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:541797590,Calanda Felsberg,13,0,,1,1,,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417904746,FHGR Comercialstrasse,8,0,,1,1,6,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,7,1,,1,1,8,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417914293,GBC,0,4,,1,1,6,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:531179604,Giacomettistrasse,10,0,,1,1,,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:637502523,Giacomettistrasse Ost,11,0,,1,1,,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:531180168,Haldenstein,7,4,,1,1,6,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:611402552,Haldenstein Schule,9,0,,1,1,,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:596097211,Hof Masans,8,0,,1,1,,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417910879,Kantonsspital Graubünden,9,1,,1,1,12,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417915048,Karlihof,0,8,,1,1,8,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:596097121,Kornquader,1,0,,1,1,,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:596097507,Kurfirsten,8,0,,1,1,,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:541797442,Lacuna,5,2,,1,1,8,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417916007,Neumühle,1,9,,1,1,10,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417912208,Obere Au,9,6,,1,1,12,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417905945,Postplatz,4,7,,1,1,12,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:543355750,Pulvermühle,3,0,,1,1,,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:584262949,RhB Ringstrasse,0,0,,1,1,,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:637502997,Richtstrasse,3,0,,1,1,,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:541797537,Turnhalle Felsberg,10,0,,1,1,,2026-12-05T10:14:08Z,ok
+2026-12-05T10:16:51Z,nextbike_ms:417915385,sinergia,3,6,,1,1,8,2026-12-05T10:14:08Z,ok
