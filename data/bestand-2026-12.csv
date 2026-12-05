@@ -738,3 +738,21 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-05T15:49:55Z,nextbike_ms:543355750,Pulvermühle,2,0,,1,1,,2026-12-05T15:48:39Z,ok
 2026-12-05T15:49:55Z,nextbike_ms:611402808,Saluferstrasse,1,0,,1,1,,2026-12-05T15:48:39Z,ok
 2026-12-05T15:49:55Z,nextbike_ms:596097490,Werkhof Chur,5,0,,1,1,,2026-12-05T15:48:39Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:637502938,Bahnhof Chur West,9,0,,1,1,,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:417916321,Bahnhof Nord  ,4,4,,1,1,12,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:417916629,Bahnhof Süd,11,1,,1,1,12,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:478307351,Bahnhofplatz,9,3,,1,1,16,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:417911802,Brambrüeschbahn,2,0,,1,1,,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:417904746,FHGR Comercialstrasse,9,0,,1,1,6,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,2,6,,1,1,8,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:508827429,Fontana Spital ,8,0,,1,1,8,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:543355971,Fortuna,2,0,,1,1,,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:637502523,Giacomettistrasse Ost,11,0,,1,1,,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:596097507,Kurfirsten,10,0,,1,1,,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:584262919,Markplatz Landquart,1,0,,1,1,,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:417916007,Neumühle,4,6,,1,1,10,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:417910525,PHGR Campus,0,8,,1,1,8,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:417905945,Postplatz,0,10,,1,1,12,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:584262973,Primarschule Landquart,1,0,,1,1,,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:417913038,Stadthaus Chur,3,7,,1,1,10,2026-12-05T16:31:17Z,ok
+2026-12-05T16:34:15Z,nextbike_ms:596097490,Werkhof Chur,3,0,,1,1,,2026-12-05T16:31:17Z,ok
