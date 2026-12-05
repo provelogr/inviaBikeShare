@@ -639,3 +639,15 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-05T10:16:51Z,nextbike_ms:637502997,Richtstrasse,3,0,,1,1,,2026-12-05T10:14:08Z,ok
 2026-12-05T10:16:51Z,nextbike_ms:541797537,Turnhalle Felsberg,10,0,,1,1,,2026-12-05T10:14:08Z,ok
 2026-12-05T10:16:51Z,nextbike_ms:417915385,sinergia,3,6,,1,1,8,2026-12-05T10:14:08Z,ok
+2026-12-05T11:14:05Z,nextbike_ms:637502938,Bahnhof Chur West,3,0,,1,1,,2026-12-05T11:11:05Z,ok
+2026-12-05T11:14:05Z,nextbike_ms:543355845,Bahnhof Wiesental,13,0,,1,1,10,2026-12-05T11:11:05Z,ok
+2026-12-05T11:14:05Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,8,0,,1,1,8,2026-12-05T11:11:05Z,ok
+2026-12-05T11:14:05Z,nextbike_ms:543355971,Fortuna,4,0,,1,1,,2026-12-05T11:11:05Z,ok
+2026-12-05T11:14:05Z,nextbike_ms:596097211,Hof Masans,9,0,,1,1,,2026-12-05T11:11:05Z,ok
+2026-12-05T11:14:05Z,nextbike_ms:417910879,Kantonsspital Graubünden,8,2,,1,1,12,2026-12-05T11:11:05Z,ok
+2026-12-05T11:14:05Z,nextbike_ms:416967588,Klinik Waldhaus,0,6,,1,1,6,2026-12-05T11:11:05Z,ok
+2026-12-05T11:14:05Z,nextbike_ms:596097507,Kurfirsten,6,0,,1,1,,2026-12-05T11:11:05Z,ok
+2026-12-05T11:14:05Z,nextbike_ms:541797442,Lacuna,3,3,,1,1,8,2026-12-05T11:11:05Z,ok
+2026-12-05T11:14:05Z,nextbike_ms:417912208,Obere Au,8,7,,1,1,12,2026-12-05T11:11:05Z,ok
+2026-12-05T11:14:05Z,nextbike_ms:417913915,Obertor,0,8,,1,1,8,2026-12-05T11:11:05Z,ok
+2026-12-05T11:14:05Z,nextbike_ms:417913038,Stadthaus Chur,2,8,,1,1,10,2026-12-05T11:11:05Z,ok
