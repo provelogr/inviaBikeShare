@@ -597,3 +597,15 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-04T23:30:20Z,nextbike_ms:417913038,Stadthaus Chur,3,8,,1,1,10,2026-12-04T23:28:07Z,ok
 2026-12-04T23:30:20Z,nextbike_ms:541797537,Turnhalle Felsberg,9,0,,1,1,,2026-12-04T23:28:07Z,ok
 2026-12-04T23:30:20Z,nextbike_ms:417915385,sinergia,1,7,,1,1,8,2026-12-04T23:28:07Z,ok
+2026-12-05T00:30:05Z,nextbike_ms:417916321,Bahnhof Nord  ,6,3,,1,1,12,2026-12-04T23:47:24Z,ok
+2026-12-05T00:30:05Z,nextbike_ms:417916629,Bahnhof Süd,13,0,,1,1,12,2026-12-04T23:47:24Z,ok
+2026-12-05T00:30:05Z,nextbike_ms:637502967,Böschenstrasse,4,0,,1,1,,2026-12-04T23:47:24Z,ok
+2026-12-05T00:30:05Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,2,6,,1,1,8,2026-12-04T23:47:24Z,ok
+2026-12-05T00:30:05Z,nextbike_ms:596097211,Hof Masans,9,0,,1,1,,2026-12-04T23:47:24Z,ok
+2026-12-05T00:30:05Z,nextbike_ms:417910879,Kantonsspital Graubünden,4,8,,1,1,12,2026-12-04T23:47:24Z,ok
+2026-12-05T00:30:05Z,nextbike_ms:596097533,Kornplatz,0,0,,1,1,,2026-12-04T23:47:24Z,ok
+2026-12-05T00:30:05Z,nextbike_ms:596097507,Kurfirsten,10,0,,1,1,,2026-12-04T23:47:24Z,ok
+2026-12-05T00:30:05Z,nextbike_ms:417916007,Neumühle,3,7,,1,1,10,2026-12-04T23:47:24Z,ok
+2026-12-05T00:30:05Z,nextbike_ms:417913915,Obertor,1,7,,1,1,8,2026-12-04T23:47:24Z,ok
+2026-12-05T00:30:05Z,nextbike_ms:417905945,Postplatz,3,8,,1,1,12,2026-12-04T23:47:24Z,ok
+2026-12-05T00:30:05Z,nextbike_ms:637502997,Richtstrasse,4,0,,1,1,,2026-12-04T23:47:24Z,ok
