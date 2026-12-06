@@ -827,3 +827,8 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-06T06:42:45Z,nextbike_ms:611402808,Saluferstrasse,3,0,,1,1,,2026-12-06T06:41:15Z,ok
 2026-12-06T06:42:45Z,nextbike_ms:541797537,Turnhalle Felsberg,12,0,,1,1,,2026-12-06T06:41:15Z,ok
 2026-12-06T06:42:45Z,nextbike_ms:417915385,sinergia,3,7,,1,1,8,2026-12-06T06:41:15Z,ok
+2026-12-06T07:58:08Z,nextbike_ms:417916321,Bahnhof Nord  ,4,4,,1,1,12,2026-12-06T07:15:52Z,ok
+2026-12-06T07:58:08Z,nextbike_ms:417910879,Kantonsspital Graubünden,5,3,,1,1,12,2026-12-06T07:15:52Z,ok
+2026-12-06T07:58:08Z,nextbike_ms:541797442,Lacuna,3,3,,1,1,8,2026-12-06T07:15:52Z,ok
+2026-12-06T07:58:08Z,nextbike_ms:417905945,Postplatz,1,9,,1,1,12,2026-12-06T07:15:52Z,ok
+2026-12-06T07:58:08Z,nextbike_ms:543355750,Pulvermühle,1,0,,1,1,,2026-12-06T07:15:52Z,ok
