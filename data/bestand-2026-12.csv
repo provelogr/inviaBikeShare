@@ -806,3 +806,24 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-06T02:55:01Z,nextbike_ms:541797537,Turnhalle Felsberg,13,0,,1,1,,2026-12-06T02:40:16Z,ok
 2026-12-06T02:55:01Z,nextbike_ms:611402512,Turnhalle Zizers,6,0,,1,1,,2026-12-06T02:40:16Z,ok
 2026-12-06T02:55:01Z,nextbike_ms:417915385,sinergia,2,7,,1,1,8,2026-12-06T02:40:16Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:543355895,Austrasse,20,0,,1,1,12,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:417916321,Bahnhof Nord  ,2,6,,1,1,12,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:417916629,Bahnhof Süd,7,5,,1,1,12,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:478307351,Bahnhofplatz,2,14,,1,1,16,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,3,0,,1,1,4,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:417911802,Brambrüeschbahn,0,0,,1,1,,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:417917076,Cadonaustrasse,3,3,,1,1,6,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:417914293,GBC,1,3,,1,1,6,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:531179604,Giacomettistrasse,22,0,,1,1,,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:417914652,Kantonsschule Plessur,0,8,,1,1,8,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:417910879,Kantonsspital Graubünden,6,3,,1,1,12,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:417915048,Karlihof,1,7,,1,1,8,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:596097507,Kurfirsten,11,0,,1,1,,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:541797442,Lacuna,4,2,,1,1,8,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:596097523,Loestrasse,0,0,,1,1,,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:417916007,Neumühle,2,7,,1,1,10,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:417912208,Obere Au,11,6,,1,1,12,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:543355750,Pulvermühle,2,0,,1,1,,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:611402808,Saluferstrasse,3,0,,1,1,,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:541797537,Turnhalle Felsberg,12,0,,1,1,,2026-12-06T06:41:15Z,ok
+2026-12-06T06:42:45Z,nextbike_ms:417915385,sinergia,3,7,,1,1,8,2026-12-06T06:41:15Z,ok
