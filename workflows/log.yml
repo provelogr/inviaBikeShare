@@ -1,8 +1,11 @@
 name: Stationsbestand loggen
 
+# Startet stündlich und fragt dann 58 Minuten lang jede Minute ab.
+# GitHub startet geplante Läufe unpünktlich, mit dieser Anordnung gibt es trotzdem kaum Lücken.
+
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '7 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,21 +18,37 @@ concurrency:
 jobs:
   log:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 62
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - name: Bestand abfragen
-        run: python3 logger/collect.py
-
-      - name: Speichern
+      - name: Bestand jede Minute abfragen und speichern
         run: |
           git config user.name "bikeshare-logger"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data
-          if git diff --cached --quiet; then
-            echo "keine Änderungen"
-          else
-            git commit -m "Bestand $(date -u +%Y-%m-%dT%H:%MZ)"
-            git push || (git pull --rebase && git push)
-          fi
+
+          DAUER=${LOOP_SEKUNDEN:-3480}        # Laufzeit: 58 Minuten
+          PAUSE=${PAUSE_SEKUNDEN:-60}         # Abstand zwischen zwei Abfragen
+          SPEICHERN_ALLE=${SPEICHER_SEKUNDEN:-900}
+          DIREKT=${QUELLE_DIREKT:-https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_ch/gbfs.json}
+
+          speichern() {
+            git add -A data data_direkt
+            if git diff --cached --quiet; then return 0; fi
+            git commit -q -m "Bestand $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q || { git pull -q --rebase && git push -q; } || echo "Push fehlgeschlagen, naechster Versuch spaeter"
+          }
+
+          START=$(date +%s)
+          LETZTES=$START
+          while [ $(( $(date +%s) - START )) -lt "$DAUER" ]; do
+            # Quelle 1: Sammelfeed sharedmobility.ch (nur nextbike), Quelle 2: direkt bei nextbike, zum Vergleich
+            python3 logger/collect.py || true
+            GBFS_URL="$DIREKT" DATA_DIR=data_direkt ID_PREFIX= python3 logger/collect.py || true
+            if [ $(( $(date +%s) - LETZTES )) -ge "$SPEICHERN_ALLE" ]; then
+              speichern
+              LETZTES=$(date +%s)
+            fi
+            sleep "$PAUSE"
+          done
+          speichern
