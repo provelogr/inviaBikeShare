@@ -330,3 +330,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-06T21:59:38Z,531179604,Giacomettistrasse,28,0,E:19;V:9,1,1,,2026-12-06T21:59:18Z,ok
 2026-12-06T22:02:53Z,637502523,Giacomettistrasse Ost,11,0,E:3;V:8,1,1,,2026-12-06T22:02:22Z,ok
 2026-12-06T22:13:42Z,417914652,Kantonsschule Plessur,0,8,,1,1,8,2026-12-06T22:13:33Z,ok
+2026-12-06T22:22:22Z,417916321,Bahnhof Nord  ,4,3,E:3;V:1,1,1,12,2026-12-06T22:21:40Z,ok
