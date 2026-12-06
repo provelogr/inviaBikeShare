@@ -846,3 +846,10 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-06T08:46:43Z,nextbike_ms:417905945,Postplatz,0,10,,1,1,12,2026-12-06T08:36:06Z,ok
 2026-12-06T08:46:43Z,nextbike_ms:543355750,Pulvermühle,0,0,,1,1,,2026-12-06T08:36:06Z,ok
 2026-12-06T08:46:43Z,nextbike_ms:508827466,Sommeraustrasse,7,1,,1,1,8,2026-12-06T08:36:06Z,ok
+2026-12-06T09:38:38Z,nextbike_ms:637502938,Bahnhof Chur West,8,0,,1,1,,2026-12-06T09:36:10Z,ok
+2026-12-06T09:38:38Z,nextbike_ms:417916629,Bahnhof Süd,6,6,,1,1,12,2026-12-06T09:36:10Z,ok
+2026-12-06T09:38:38Z,nextbike_ms:543355845,Bahnhof Wiesental,8,1,,1,1,10,2026-12-06T09:36:10Z,ok
+2026-12-06T09:38:38Z,nextbike_ms:478307351,Bahnhofplatz,1,15,,1,1,16,2026-12-06T09:36:10Z,ok
+2026-12-06T09:38:38Z,nextbike_ms:417917076,Cadonaustrasse,2,3,,1,1,6,2026-12-06T09:36:10Z,ok
+2026-12-06T09:38:38Z,nextbike_ms:417910879,Kantonsspital Graubünden,6,3,,1,1,12,2026-12-06T09:36:10Z,ok
+2026-12-06T09:38:38Z,nextbike_ms:417913915,Obertor,1,7,,1,1,8,2026-12-06T09:36:10Z,ok
