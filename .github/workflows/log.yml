@@ -30,10 +30,19 @@ jobs:
           DAUER=${LOOP_SEKUNDEN:-3480}        # Laufzeit: 58 Minuten
           PAUSE=${PAUSE_SEKUNDEN:-60}         # Abstand zwischen zwei Abfragen
           SPEICHERN_ALLE=${SPEICHER_SEKUNDEN:-900}
-          DIREKT=${QUELLE_DIREKT:-https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_ch/gbfs.json}
+          # Direktquelle bei nextbike: Das Netz heisst im Sammelfeed "nextbike_ms" (Chur, Stadt-ID 1055)
+          DIREKT=${QUELLE_DIREKT:-https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_ms/gbfs.json}
+
+          # Einmalig: Der erste Lauf hat versehentlich den Sammelfeed in data_direkt geschrieben, diese Daten entfernen
+          if [ -f data_direkt/state.json ] && grep -q 'sharedmobility' data_direkt/state.json; then
+            echo "Entferne fehlerhafte Testdaten aus data_direkt"
+            git rm -rq --ignore-unmatch data_direkt
+            rm -rf data_direkt
+          fi
 
           speichern() {
-            git add -A data data_direkt
+            git add -A data
+            git add -A data_direkt 2>/dev/null || true
             if git diff --cached --quiet; then return 0; fi
             git commit -q -m "Bestand $(date -u +%Y-%m-%dT%H:%MZ)"
             git push -q || { git pull -q --rebase && git push -q; } || echo "Push fehlgeschlagen, naechster Versuch spaeter"
@@ -44,7 +53,7 @@ jobs:
           while [ $(( $(date +%s) - START )) -lt "$DAUER" ]; do
             # Quelle 1: Sammelfeed sharedmobility.ch (nur nextbike), Quelle 2: direkt bei nextbike, zum Vergleich
             python3 logger/collect.py || true
-            GBFS_URL="$DIREKT" DATA_DIR=data_direkt ID_PREFIX= python3 logger/collect.py || true
+            GBFS_URL="$DIREKT" NUR_GBFS_URL=1 DATA_DIR=data_direkt ID_PREFIX= python3 logger/collect.py || true
             if [ $(( $(date +%s) - LETZTES )) -ge "$SPEICHERN_ALLE" ]; then
               speichern
               LETZTES=$(date +%s)
