@@ -860,3 +860,8 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-06T10:18:00Z,nextbike_ms:637502523,Giacomettistrasse Ost,10,0,,1,1,,2026-12-06T10:11:42Z,ok
 2026-12-06T10:18:00Z,nextbike_ms:596097211,Hof Masans,12,0,,1,1,,2026-12-06T10:11:42Z,ok
 2026-12-06T10:18:00Z,nextbike_ms:596097533,Kornplatz,1,0,,1,1,,2026-12-06T10:11:42Z,ok
+2026-12-06T10:35:58Z,nextbike_ms:417916321,Bahnhof Nord  ,4,4,,1,1,12,2026-12-06T10:28:00Z,ok
+2026-12-06T10:35:58Z,nextbike_ms:543355845,Bahnhof Wiesental,7,1,,1,1,10,2026-12-06T10:28:00Z,ok
+2026-12-06T10:35:58Z,nextbike_ms:541797590,Calanda Felsberg,13,0,,1,1,,2026-12-06T10:28:00Z,ok
+2026-12-06T10:35:58Z,nextbike_ms:543355971,Fortuna,3,0,,1,1,,2026-12-06T10:28:00Z,ok
+2026-12-06T10:35:58Z,nextbike_ms:596097533,Kornplatz,2,0,,1,1,,2026-12-06T10:28:00Z,ok
