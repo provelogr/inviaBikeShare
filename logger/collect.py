@@ -14,6 +14,7 @@ Nur Standardbibliothek, laeuft mit jedem Python 3.8+. Alle Zeiten in UTC.
 Einstellungen ueber Umgebungsvariablen (alle optional):
   GBFS_URL   eine oder mehrere Discovery-URLs (gbfs.json), durch Komma getrennt, werden zuerst probiert
   BBOX       lat_min,lon_min,lat_max,lon_max (Standard: Raum Chur - Landquart - Felsberg - Passugg)
+  NUR_GBFS_URL  1 = keine Ersatzquellen, nur GBFS_URL verwenden
   ID_PREFIX  nur Stationen, deren ID so beginnt (Standard: nextbike, damit Carsharing-Autos aus dem nationalen
              Sammel-Feed wegfallen); gibt es zu wenige solche Stationen, wird nicht gefiltert
   DATA_DIR   Ausgabeordner (Standard: data)
@@ -211,9 +212,13 @@ def main():
         with open(sp, encoding='utf-8') as f:
             state = json.load(f)
     cands = [u.strip() for u in os.environ.get('GBFS_URL', '').split(',') if u.strip()]
-    if state.get('source'):
-        cands.append(state['source'])
-    cands += CANDIDATES
+    if os.environ.get('NUR_GBFS_URL') != '1':
+        # Normalfall: bei Ausfall auf die zuletzt funktionierende Quelle und die Reservelisten ausweichen.
+        # NUR_GBFS_URL=1: ausschliesslich GBFS_URL verwenden (fuer den Vergleich mit einer zweiten Quelle,
+        # damit nie versehentlich Daten einer anderen Quelle im falschen Ordner landen).
+        if state.get('source'):
+            cands.append(state['source'])
+        cands += CANDIDATES
     seen, got = set(), None
     for u in cands:
         if u in seen:
