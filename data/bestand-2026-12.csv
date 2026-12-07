@@ -923,3 +923,24 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T05:01:29Z,nextbike_ms:417915048,Karlihof,0,7,,1,1,8,2026-12-07T05:00:25Z,ok
 2026-12-07T05:02:36Z,nextbike_ms:543355895,Austrasse,18,0,,1,1,12,2026-12-07T05:01:28Z,ok
 2026-12-07T05:02:36Z,nextbike_ms:478307351,Bahnhofplatz,2,13,,1,1,16,2026-12-07T05:01:28Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417916321,Bahnhof Nord  ,1,5,,1,1,12,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417916629,Bahnhof Süd,5,6,,1,1,12,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:543355845,Bahnhof Wiesental,5,2,,1,1,10,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:478307351,Bahnhofplatz,1,14,,1,1,16,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,6,0,,1,1,4,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417911802,Brambrüeschbahn,1,0,,1,1,,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417917076,Cadonaustrasse,2,3,,1,1,6,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,2,5,,1,1,8,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417914293,GBC,1,2,,1,1,6,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:531179604,Giacomettistrasse,26,0,,1,1,,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:596097211,Hof Masans,8,0,,1,1,,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417910879,Kantonsspital Graubünden,6,2,,1,1,12,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417915048,Karlihof,0,8,,1,1,8,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:541797499,Ob a Damm,7,0,,1,1,,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417912208,Obere Au,10,6,,1,1,12,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417913915,Obertor,0,8,,1,1,8,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417905945,Postplatz,0,9,,1,1,12,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:637502997,Richtstrasse,0,0,,1,1,,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417913038,Stadthaus Chur,0,8,,1,1,10,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:596097490,Werkhof Chur,4,0,,1,1,,2026-12-07T05:57:18Z,ok
+2026-12-07T06:14:35Z,nextbike_ms:417915385,sinergia,4,7,,1,1,8,2026-12-07T05:57:18Z,ok
