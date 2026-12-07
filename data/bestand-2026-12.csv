@@ -909,3 +909,17 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T04:14:08Z,nextbike_ms:417916321,Bahnhof Nord  ,3,4,,1,1,12,2026-12-07T04:13:31Z,ok
 2026-12-07T04:19:46Z,nextbike_ms:417916321,Bahnhof Nord  ,1,4,,1,1,12,2026-12-07T04:18:43Z,ok
 2026-12-07T04:41:18Z,nextbike_ms:611402552,Haldenstein Schule,7,0,,1,1,,2026-12-07T04:40:02Z,ok
+2026-12-07T04:59:15Z,nextbike_ms:543355895,Austrasse,20,0,,1,1,12,2026-12-07T04:58:22Z,ok
+2026-12-07T04:59:15Z,nextbike_ms:417916321,Bahnhof Nord  ,2,3,,1,1,12,2026-12-07T04:58:22Z,ok
+2026-12-07T04:59:15Z,nextbike_ms:508827429,Fontana Spital ,8,0,,1,1,8,2026-12-07T04:58:22Z,ok
+2026-12-07T04:59:15Z,nextbike_ms:637502523,Giacomettistrasse Ost,10,0,,1,1,,2026-12-07T04:58:22Z,ok
+2026-12-07T04:59:15Z,nextbike_ms:543355750,Pulvermühle,3,0,,1,1,,2026-12-07T04:58:22Z,ok
+2026-12-07T04:59:15Z,nextbike_ms:611402808,Saluferstrasse,4,0,,1,1,,2026-12-07T04:58:22Z,ok
+2026-12-07T04:59:15Z,nextbike_ms:508827466,Sommeraustrasse,6,2,,1,1,8,2026-12-07T04:58:22Z,ok
+2026-12-07T04:59:15Z,nextbike_ms:417913038,Stadthaus Chur,1,8,,1,1,10,2026-12-07T04:58:22Z,ok
+2026-12-07T05:01:29Z,nextbike_ms:417916321,Bahnhof Nord  ,3,2,,1,1,12,2026-12-07T05:00:25Z,ok
+2026-12-07T05:01:29Z,nextbike_ms:478307351,Bahnhofplatz,1,14,,1,1,16,2026-12-07T05:00:25Z,ok
+2026-12-07T05:01:29Z,nextbike_ms:417914293,GBC,2,2,,1,1,6,2026-12-07T05:00:25Z,ok
+2026-12-07T05:01:29Z,nextbike_ms:417915048,Karlihof,0,7,,1,1,8,2026-12-07T05:00:25Z,ok
+2026-12-07T05:02:36Z,nextbike_ms:543355895,Austrasse,18,0,,1,1,12,2026-12-07T05:01:28Z,ok
+2026-12-07T05:02:36Z,nextbike_ms:478307351,Bahnhofplatz,2,13,,1,1,16,2026-12-07T05:01:28Z,ok
