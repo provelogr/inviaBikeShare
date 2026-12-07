@@ -1578,3 +1578,23 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T21:23:54Z,nextbike_ms:478307351,Bahnhofplatz,14,2,,1,1,16,2026-12-07T21:22:22Z,ok
 2026-12-07T21:23:54Z,nextbike_ms:637502997,Richtstrasse,3,0,,1,1,,2026-12-07T21:22:22Z,ok
 2026-12-07T21:26:05Z,nextbike_ms:417916321,Bahnhof Nord  ,6,4,,1,1,12,2026-12-07T21:24:26Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:417916629,Bahnhof Süd,4,7,,1,1,12,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:478307351,Bahnhofplatz,16,0,,1,1,16,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:611402854,Dorfplatz Malans,4,0,,1,1,,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,0,8,,1,1,8,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:508827429,Fontana Spital ,1,6,,1,1,8,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:531179604,Giacomettistrasse,13,0,,1,1,,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:637502523,Giacomettistrasse Ost,11,0,,1,1,,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:596097211,Hof Masans,11,0,,1,1,,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:417910879,Kantonsspital Graubünden,1,9,,1,1,12,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:417915048,Karlihof,1,7,,1,1,8,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:596097533,Kornplatz,5,0,,1,1,,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:541797442,Lacuna,7,0,,1,1,8,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:541797499,Ob a Damm,9,0,,1,1,,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:417913915,Obertor,6,1,,1,1,8,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:543355750,Pulvermühle,4,0,,1,1,,2026-12-07T22:12:08Z,ok
+2026-12-07T22:26:06Z,nextbike_ms:417913038,Stadthaus Chur,1,9,,1,1,10,2026-12-07T22:12:08Z,ok
+2026-12-07T22:31:41Z,nextbike_ms:531179983,EHL Passugg,0,6,,1,1,6,2026-12-07T22:30:26Z,ok
+2026-12-07T22:31:41Z,nextbike_ms:508827429,Fontana Spital ,2,6,,1,1,8,2026-12-07T22:30:26Z,ok
+2026-12-07T22:31:41Z,nextbike_ms:543355971,Fortuna,13,0,,1,1,,2026-12-07T22:30:26Z,ok
+2026-12-07T22:31:41Z,nextbike_ms:417916007,Neumühle,3,6,,1,1,10,2026-12-07T22:30:26Z,ok
