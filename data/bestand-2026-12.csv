@@ -905,3 +905,6 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T03:17:30Z,nextbike_ms:508827466,Sommeraustrasse,5,3,,1,1,8,2026-12-07T03:16:41Z,ok
 2026-12-07T03:17:30Z,nextbike_ms:417913038,Stadthaus Chur,0,9,,1,1,10,2026-12-07T03:16:41Z,ok
 2026-12-07T03:17:30Z,nextbike_ms:541797537,Turnhalle Felsberg,13,0,,1,1,,2026-12-07T03:16:41Z,ok
+2026-12-07T04:14:08Z,nextbike_ms:543355895,Austrasse,21,0,,1,1,12,2026-12-07T04:13:31Z,ok
+2026-12-07T04:14:08Z,nextbike_ms:417916321,Bahnhof Nord  ,3,4,,1,1,12,2026-12-07T04:13:31Z,ok
+2026-12-07T04:19:46Z,nextbike_ms:417916321,Bahnhof Nord  ,1,4,,1,1,12,2026-12-07T04:18:43Z,ok
