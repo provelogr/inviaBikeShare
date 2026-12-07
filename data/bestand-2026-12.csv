@@ -1598,3 +1598,9 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T22:31:41Z,nextbike_ms:508827429,Fontana Spital ,2,6,,1,1,8,2026-12-07T22:30:26Z,ok
 2026-12-07T22:31:41Z,nextbike_ms:543355971,Fortuna,13,0,,1,1,,2026-12-07T22:30:26Z,ok
 2026-12-07T22:31:41Z,nextbike_ms:417916007,Neumühle,3,6,,1,1,10,2026-12-07T22:30:26Z,ok
+2026-12-07T23:18:36Z,nextbike_ms:543355936,Bahnhof Felsberg,6,0,,1,1,,2026-12-07T23:16:12Z,ok
+2026-12-07T23:18:36Z,nextbike_ms:417910879,Kantonsspital Graubünden,0,10,,1,1,12,2026-12-07T23:16:12Z,ok
+2026-12-07T23:18:36Z,nextbike_ms:417915688,Naturmuseum,3,5,,1,1,8,2026-12-07T23:16:12Z,ok
+2026-12-07T23:18:36Z,nextbike_ms:417916007,Neumühle,4,6,,1,1,10,2026-12-07T23:16:12Z,ok
+2026-12-07T23:18:36Z,nextbike_ms:417913915,Obertor,7,0,,1,1,8,2026-12-07T23:16:12Z,ok
+2026-12-07T23:18:36Z,nextbike_ms:417910525,PHGR Campus,4,4,,1,1,8,2026-12-07T23:16:12Z,ok
