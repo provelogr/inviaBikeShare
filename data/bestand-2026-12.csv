@@ -1190,3 +1190,12 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T13:35:49Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,8,0,,1,1,8,2026-12-07T13:34:42Z,ok
 2026-12-07T13:35:49Z,nextbike_ms:417914652,Kantonsschule Plessur,1,4,,1,1,8,2026-12-07T13:34:42Z,ok
 2026-12-07T13:35:49Z,nextbike_ms:596097490,Werkhof Chur,5,0,,1,1,,2026-12-07T13:34:42Z,ok
+2026-12-07T14:35:43Z,nextbike_ms:417916321,Bahnhof Nord  ,5,7,,1,1,12,2026-12-07T13:49:58Z,ok
+2026-12-07T14:35:43Z,nextbike_ms:478307351,Bahnhofplatz,10,5,,1,1,16,2026-12-07T13:49:58Z,ok
+2026-12-07T14:35:43Z,nextbike_ms:417904746,FHGR Comercialstrasse,6,0,,1,1,6,2026-12-07T13:49:58Z,ok
+2026-12-07T14:35:43Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,9,0,,1,1,8,2026-12-07T13:49:58Z,ok
+2026-12-07T14:35:43Z,nextbike_ms:417914652,Kantonsschule Plessur,0,8,,1,1,8,2026-12-07T13:49:58Z,ok
+2026-12-07T14:35:43Z,nextbike_ms:596097507,Kurfirsten,1,0,,1,1,,2026-12-07T13:49:58Z,ok
+2026-12-07T14:35:43Z,nextbike_ms:417912208,Obere Au,15,5,,1,1,12,2026-12-07T13:49:58Z,ok
+2026-12-07T14:35:43Z,nextbike_ms:417913915,Obertor,10,0,,1,1,8,2026-12-07T13:49:58Z,ok
+2026-12-07T14:35:43Z,nextbike_ms:417913038,Stadthaus Chur,6,7,,1,1,10,2026-12-07T13:49:58Z,ok
