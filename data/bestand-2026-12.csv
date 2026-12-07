@@ -1518,3 +1518,12 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T18:58:41Z,nextbike_ms:541797442,Lacuna,3,2,,1,1,8,2026-12-07T18:57:58Z,ok
 2026-12-07T18:58:41Z,nextbike_ms:508827466,Sommeraustrasse,3,4,,1,1,8,2026-12-07T18:57:58Z,ok
 2026-12-07T19:00:58Z,nextbike_ms:596097121,Kornquader,6,0,,1,1,,2026-12-07T19:00:05Z,ok
+2026-12-07T19:03:16Z,nextbike_ms:478307351,Bahnhofplatz,15,1,,1,1,16,2026-12-07T19:02:05Z,ok
+2026-12-07T19:03:16Z,nextbike_ms:417911802,Brambrüeschbahn,4,0,,1,1,,2026-12-07T19:02:05Z,ok
+2026-12-07T19:05:32Z,nextbike_ms:543355971,Fortuna,13,0,,1,1,,2026-12-07T19:04:05Z,ok
+2026-12-07T19:05:32Z,nextbike_ms:417915385,sinergia,2,7,,1,1,8,2026-12-07T19:04:05Z,ok
+2026-12-07T19:07:49Z,nextbike_ms:541797442,Lacuna,2,2,,1,1,8,2026-12-07T19:07:07Z,ok
+2026-12-07T19:07:49Z,nextbike_ms:417913915,Obertor,4,4,,1,1,8,2026-12-07T19:07:07Z,ok
+2026-12-07T19:10:06Z,nextbike_ms:417911802,Brambrüeschbahn,5,0,,1,1,,2026-12-07T19:09:07Z,ok
+2026-12-07T19:14:39Z,nextbike_ms:596097507,Kurfirsten,3,0,,1,1,,2026-12-07T19:12:13Z,ok
+2026-12-07T19:14:39Z,nextbike_ms:541797442,Lacuna,3,1,,1,1,8,2026-12-07T19:12:13Z,ok
