@@ -340,3 +340,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T01:27:02Z,417913915,Obertor,1,7,E:1,1,1,8,2026-12-07T01:26:41Z,ok
 2026-12-07T02:10:56Z,584263090,Forum Ried,0,0,,1,1,,2026-12-07T02:10:23Z,ok
 2026-12-07T02:12:02Z,417916629,Bahnhof Süd,6,6,V:6,1,1,12,2026-12-07T02:11:27Z,ok
+2026-12-07T02:20:49Z,584262949,RhB Ringstrasse,4,0,E:1;V:3,1,1,,2026-12-07T02:20:35Z,ok
+2026-12-07T02:23:00Z,417904746,FHGR Comercialstrasse,3,2,E:1;V:2,1,1,6,2026-12-07T02:22:35Z,ok
