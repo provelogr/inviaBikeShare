@@ -1278,3 +1278,23 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T15:20:46Z,nextbike_ms:417914652,Kantonsschule Plessur,0,8,,1,1,8,2026-12-07T15:19:21Z,ok
 2026-12-07T15:20:46Z,nextbike_ms:417915048,Karlihof,0,5,,1,1,8,2026-12-07T15:19:21Z,ok
 2026-12-07T15:20:46Z,nextbike_ms:596097533,Kornplatz,5,0,,1,1,,2026-12-07T15:19:21Z,ok
+2026-12-07T15:22:58Z,nextbike_ms:417916321,Bahnhof Nord  ,10,1,,1,1,12,2026-12-07T15:21:26Z,ok
+2026-12-07T15:22:58Z,nextbike_ms:417916629,Bahnhof Süd,4,7,,1,1,12,2026-12-07T15:21:26Z,ok
+2026-12-07T15:22:58Z,nextbike_ms:417917076,Cadonaustrasse,4,2,,1,1,6,2026-12-07T15:21:26Z,ok
+2026-12-07T15:22:58Z,nextbike_ms:417913038,Stadthaus Chur,5,7,,1,1,10,2026-12-07T15:21:26Z,ok
+2026-12-07T15:24:03Z,nextbike_ms:478307351,Bahnhofplatz,16,0,,1,1,16,2026-12-07T15:22:31Z,ok
+2026-12-07T15:26:15Z,nextbike_ms:478307351,Bahnhofplatz,18,0,,1,1,16,2026-12-07T15:24:31Z,ok
+2026-12-07T15:26:15Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,1,0,,1,1,4,2026-12-07T15:24:31Z,ok
+2026-12-07T15:26:15Z,nextbike_ms:417911802,Brambrüeschbahn,3,0,,1,1,,2026-12-07T15:24:31Z,ok
+2026-12-07T15:26:15Z,nextbike_ms:417910879,Kantonsspital Graubünden,11,0,,1,1,12,2026-12-07T15:24:31Z,ok
+2026-12-07T15:30:40Z,nextbike_ms:417916629,Bahnhof Süd,5,6,,1,1,12,2026-12-07T15:28:35Z,ok
+2026-12-07T15:30:40Z,nextbike_ms:478307351,Bahnhofplatz,17,0,,1,1,16,2026-12-07T15:28:35Z,ok
+2026-12-07T15:30:40Z,nextbike_ms:541797590,Calanda Felsberg,8,0,,1,1,,2026-12-07T15:28:35Z,ok
+2026-12-07T15:30:40Z,nextbike_ms:417904746,FHGR Comercialstrasse,5,1,,1,1,6,2026-12-07T15:28:35Z,ok
+2026-12-07T15:30:40Z,nextbike_ms:417910879,Kantonsspital Graubünden,10,0,,1,1,12,2026-12-07T15:28:35Z,ok
+2026-12-07T15:30:40Z,nextbike_ms:417913915,Obertor,8,0,,1,1,8,2026-12-07T15:28:35Z,ok
+2026-12-07T15:31:46Z,nextbike_ms:417916321,Bahnhof Nord  ,9,2,,1,1,12,2026-12-07T15:30:35Z,ok
+2026-12-07T15:31:46Z,nextbike_ms:478307351,Bahnhofplatz,16,0,,1,1,16,2026-12-07T15:30:35Z,ok
+2026-12-07T15:31:46Z,nextbike_ms:417910879,Kantonsspital Graubünden,9,0,,1,1,12,2026-12-07T15:30:35Z,ok
+2026-12-07T15:31:46Z,nextbike_ms:416967588,Klinik Waldhaus,2,2,,1,1,6,2026-12-07T15:30:35Z,ok
+2026-12-07T15:31:46Z,nextbike_ms:543355750,Pulvermühle,2,0,,1,1,,2026-12-07T15:30:35Z,ok
