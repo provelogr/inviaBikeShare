@@ -1,7 +1,7 @@
 name: Stationsbestand loggen
 
-# Startet stündlich und fragt dann 58 Minuten lang jede Minute ab.
-# GitHub startet geplante Läufe unpünktlich, mit dieser Anordnung gibt es trotzdem kaum Lücken.
+# Ein Lauf fragt 58 Minuten lang jede Minute ab und stösst nach 50 Minuten den nächsten Lauf an, der in der Warteschlange
+# auf das Ende wartet. So gibt es keine Pausen. Der stündliche Zeitplan dient nur als Notanker, falls die Kette einmal abreisst.
 
 on:
   schedule:
@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: write      # nötig, damit ein Lauf den nächsten anstossen darf
 
 concurrency:
   group: bestand-logger
@@ -23,6 +24,8 @@ jobs:
       - uses: actions/checkout@v5
 
       - name: Bestand jede Minute abfragen und speichern
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "bikeshare-logger"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -30,6 +33,7 @@ jobs:
           DAUER=${LOOP_SEKUNDEN:-3480}        # Laufzeit: 58 Minuten
           PAUSE=${PAUSE_SEKUNDEN:-60}         # Abstand zwischen zwei Abfragen
           SPEICHERN_ALLE=${SPEICHER_SEKUNDEN:-900}
+          NAECHSTER_AB=${NAECHSTER_AB_SEKUNDEN:-3000}   # nach 50 Minuten den Folgelauf anstossen (wartet dann in der Warteschlange)
           # Direktquelle bei nextbike: Das Netz heisst im Sammelfeed "nextbike_ms" (Chur, Stadt-ID 1055)
           DIREKT=${QUELLE_DIREKT:-https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_ms/gbfs.json}
 
@@ -50,10 +54,17 @@ jobs:
 
           START=$(date +%s)
           LETZTES=$START
+          FOLGE=0
           while [ $(( $(date +%s) - START )) -lt "$DAUER" ]; do
             # Quelle 1: Sammelfeed sharedmobility.ch (nur nextbike), Quelle 2: direkt bei nextbike, zum Vergleich
             python3 logger/collect.py || true
             GBFS_URL="$DIREKT" NUR_GBFS_URL=1 DATA_DIR=data_direkt ID_PREFIX= python3 logger/collect.py || true
+            # Kettenstart: Der Lauf stösst kurz vor seinem Ende den nächsten an. Der wartet dank «concurrency» auf das Ende
+            # dieses Laufs und beginnt dann sofort. Damit hängt die Abdeckung nicht mehr am unpünktlichen Zeitplan von GitHub.
+            if [ "$FOLGE" -eq 0 ] && [ $(( $(date +%s) - START )) -ge "$NAECHSTER_AB" ]; then
+              FOLGE=1
+              gh workflow run log.yml --ref "${GITHUB_REF_NAME:-main}" || echo "Folgelauf konnte nicht angestossen werden, der Zeitplan startet spaeter einen neuen Lauf"
+            fi
             if [ $(( $(date +%s) - LETZTES )) -ge "$SPEICHERN_ALLE" ]; then
               speichern
               LETZTES=$(date +%s)
