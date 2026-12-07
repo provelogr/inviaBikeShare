@@ -1571,3 +1571,10 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T21:07:29Z,nextbike_ms:417915385,sinergia,2,7,,1,1,8,2026-12-07T21:06:03Z,ok
 2026-12-07T21:10:45Z,nextbike_ms:417916321,Bahnhof Nord  ,3,7,,1,1,12,2026-12-07T21:09:07Z,ok
 2026-12-07T21:12:55Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,1,7,,1,1,8,2026-12-07T21:11:07Z,ok
+2026-12-07T21:20:38Z,nextbike_ms:417916321,Bahnhof Nord  ,4,6,,1,1,12,2026-12-07T21:18:22Z,ok
+2026-12-07T21:20:38Z,nextbike_ms:478307351,Bahnhofplatz,16,0,,1,1,16,2026-12-07T21:18:22Z,ok
+2026-12-07T21:21:44Z,nextbike_ms:417916321,Bahnhof Nord  ,5,5,,1,1,12,2026-12-07T21:20:19Z,ok
+2026-12-07T21:21:44Z,nextbike_ms:478307351,Bahnhofplatz,15,1,,1,1,16,2026-12-07T21:20:19Z,ok
+2026-12-07T21:23:54Z,nextbike_ms:478307351,Bahnhofplatz,14,2,,1,1,16,2026-12-07T21:22:22Z,ok
+2026-12-07T21:23:54Z,nextbike_ms:637502997,Richtstrasse,3,0,,1,1,,2026-12-07T21:22:22Z,ok
+2026-12-07T21:26:05Z,nextbike_ms:417916321,Bahnhof Nord  ,6,4,,1,1,12,2026-12-07T21:24:26Z,ok
