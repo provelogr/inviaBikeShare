@@ -908,3 +908,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T04:14:08Z,nextbike_ms:543355895,Austrasse,21,0,,1,1,12,2026-12-07T04:13:31Z,ok
 2026-12-07T04:14:08Z,nextbike_ms:417916321,Bahnhof Nord  ,3,4,,1,1,12,2026-12-07T04:13:31Z,ok
 2026-12-07T04:19:46Z,nextbike_ms:417916321,Bahnhof Nord  ,1,4,,1,1,12,2026-12-07T04:18:43Z,ok
+2026-12-07T04:41:18Z,nextbike_ms:611402552,Haldenstein Schule,7,0,,1,1,,2026-12-07T04:40:02Z,ok
