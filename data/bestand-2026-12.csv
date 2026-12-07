@@ -1252,3 +1252,29 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T15:06:36Z,nextbike_ms:417910879,Kantonsspital Graubünden,10,0,,1,1,12,2026-12-07T15:04:11Z,ok
 2026-12-07T15:06:36Z,nextbike_ms:417911350,Kreuzspital,2,3,,1,1,6,2026-12-07T15:04:11Z,ok
 2026-12-07T15:06:36Z,nextbike_ms:611402808,Saluferstrasse,3,0,,1,1,,2026-12-07T15:04:11Z,ok
+2026-12-07T15:07:43Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,2,0,,1,1,4,2026-12-07T15:06:10Z,ok
+2026-12-07T15:07:43Z,nextbike_ms:417912208,Obere Au,13,5,,1,1,12,2026-12-07T15:06:10Z,ok
+2026-12-07T15:07:43Z,nextbike_ms:417915385,sinergia,3,7,,1,1,8,2026-12-07T15:06:10Z,ok
+2026-12-07T15:09:53Z,nextbike_ms:417916321,Bahnhof Nord  ,9,2,,1,1,12,2026-12-07T15:08:14Z,ok
+2026-12-07T15:09:53Z,nextbike_ms:417915688,Naturmuseum,3,5,,1,1,8,2026-12-07T15:08:14Z,ok
+2026-12-07T15:12:04Z,nextbike_ms:417914652,Kantonsschule Plessur,0,7,,1,1,8,2026-12-07T15:10:14Z,ok
+2026-12-07T15:12:04Z,nextbike_ms:417910879,Kantonsspital Graubünden,11,0,,1,1,12,2026-12-07T15:10:14Z,ok
+2026-12-07T15:12:04Z,nextbike_ms:417912208,Obere Au,12,5,,1,1,12,2026-12-07T15:10:14Z,ok
+2026-12-07T15:12:04Z,nextbike_ms:543355750,Pulvermühle,2,0,,1,1,,2026-12-07T15:10:14Z,ok
+2026-12-07T15:12:04Z,nextbike_ms:417913038,Stadthaus Chur,8,8,,1,1,10,2026-12-07T15:10:14Z,ok
+2026-12-07T15:15:20Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,0,8,,1,1,8,2026-12-07T15:13:18Z,ok
+2026-12-07T15:15:20Z,nextbike_ms:417915048,Karlihof,3,5,,1,1,8,2026-12-07T15:13:18Z,ok
+2026-12-07T15:15:20Z,nextbike_ms:417912208,Obere Au,13,5,,1,1,12,2026-12-07T15:13:18Z,ok
+2026-12-07T15:15:20Z,nextbike_ms:543355750,Pulvermühle,3,0,,1,1,,2026-12-07T15:13:18Z,ok
+2026-12-07T15:15:20Z,nextbike_ms:417913038,Stadthaus Chur,6,8,,1,1,10,2026-12-07T15:13:18Z,ok
+2026-12-07T15:17:30Z,nextbike_ms:417917076,Cadonaustrasse,5,1,,1,1,6,2026-12-07T15:15:20Z,ok
+2026-12-07T15:17:30Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,0,7,,1,1,8,2026-12-07T15:15:20Z,ok
+2026-12-07T15:17:30Z,nextbike_ms:508827429,Fontana Spital ,4,4,,1,1,8,2026-12-07T15:15:20Z,ok
+2026-12-07T15:17:30Z,nextbike_ms:417910879,Kantonsspital Graubünden,12,0,,1,1,12,2026-12-07T15:15:20Z,ok
+2026-12-07T15:19:40Z,nextbike_ms:417917076,Cadonaustrasse,4,1,,1,1,6,2026-12-07T15:17:22Z,ok
+2026-12-07T15:19:40Z,nextbike_ms:417915385,sinergia,2,7,,1,1,8,2026-12-07T15:17:22Z,ok
+2026-12-07T15:20:46Z,nextbike_ms:543355971,Fortuna,7,0,,1,1,,2026-12-07T15:19:21Z,ok
+2026-12-07T15:20:46Z,nextbike_ms:596097211,Hof Masans,10,0,,1,1,,2026-12-07T15:19:21Z,ok
+2026-12-07T15:20:46Z,nextbike_ms:417914652,Kantonsschule Plessur,0,8,,1,1,8,2026-12-07T15:19:21Z,ok
+2026-12-07T15:20:46Z,nextbike_ms:417915048,Karlihof,0,5,,1,1,8,2026-12-07T15:19:21Z,ok
+2026-12-07T15:20:46Z,nextbike_ms:596097533,Kornplatz,5,0,,1,1,,2026-12-07T15:19:21Z,ok
