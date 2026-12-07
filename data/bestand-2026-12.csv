@@ -1067,3 +1067,21 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T10:57:11Z,nextbike_ms:417913915,Obertor,8,0,,1,1,8,2026-12-07T10:56:05Z,ok
 2026-12-07T10:57:11Z,nextbike_ms:417905945,Postplatz,5,7,,1,1,12,2026-12-07T10:56:05Z,ok
 2026-12-07T10:57:11Z,nextbike_ms:417913038,Stadthaus Chur,6,8,,1,1,10,2026-12-07T10:56:05Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:637502938,Bahnhof Chur West,3,0,,1,1,,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,8,0,,1,1,4,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:417917076,Cadonaustrasse,7,0,,1,1,6,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:417904746,FHGR Comercialstrasse,8,0,,1,1,6,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,2,6,,1,1,8,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:417914293,GBC,1,3,,1,1,6,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:637502523,Giacomettistrasse Ost,10,0,,1,1,,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:417914652,Kantonsschule Plessur,0,8,,1,1,8,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:417910879,Kantonsspital Graubünden,3,4,,1,1,12,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:596097533,Kornplatz,4,0,,1,1,,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:417911350,Kreuzspital,4,1,,1,1,6,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:541797442,Lacuna,3,2,,1,1,8,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:417915688,Naturmuseum,4,4,,1,1,8,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:417916007,Neumühle,4,6,,1,1,10,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:417910525,PHGR Campus,4,4,,1,1,8,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:417913038,Stadthaus Chur,2,8,,1,1,10,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:596097490,Werkhof Chur,4,0,,1,1,,2026-12-07T11:11:22Z,ok
+2026-12-07T11:13:40Z,nextbike_ms:417915385,sinergia,1,7,,1,1,8,2026-12-07T11:11:22Z,ok
