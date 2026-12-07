@@ -333,3 +333,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-06T22:22:22Z,417916321,Bahnhof Nord  ,4,3,E:3;V:1,1,1,12,2026-12-06T22:21:40Z,ok
 2026-12-06T23:29:37Z,417916321,Bahnhof Nord  ,3,4,E:2;V:1,1,1,12,2026-12-06T23:28:43Z,ok
 2026-12-06T23:29:37Z,417905201,FHGR Pulvermühlestrasse,3,5,E:3,1,1,8,2026-12-06T23:28:43Z,ok
+2026-12-06T23:52:23Z,478307351,Bahnhofplatz,1,14,V:1,1,1,16,2026-12-06T23:52:08Z,ok
+2026-12-06T23:54:32Z,478307351,Bahnhofplatz,1,15,V:1,1,1,16,2026-12-06T23:54:10Z,ok
