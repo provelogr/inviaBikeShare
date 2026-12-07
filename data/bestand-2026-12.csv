@@ -1004,3 +1004,14 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T09:22:16Z,nextbike_ms:417904746,FHGR Comercialstrasse,6,0,,1,1,6,2026-12-07T09:21:36Z,ok
 2026-12-07T09:22:16Z,nextbike_ms:531179604,Giacomettistrasse,4,0,,1,1,,2026-12-07T09:21:36Z,ok
 2026-12-07T09:22:16Z,nextbike_ms:417915385,sinergia,4,7,,1,1,8,2026-12-07T09:21:36Z,ok
+2026-12-07T09:39:07Z,nextbike_ms:543355895,Austrasse,6,6,,1,1,12,2026-12-07T09:38:58Z,ok
+2026-12-07T09:39:07Z,nextbike_ms:417916321,Bahnhof Nord  ,3,4,,1,1,12,2026-12-07T09:38:58Z,ok
+2026-12-07T09:39:07Z,nextbike_ms:417916629,Bahnhof Süd,5,7,,1,1,12,2026-12-07T09:38:58Z,ok
+2026-12-07T09:39:07Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,3,3,,1,1,8,2026-12-07T09:38:58Z,ok
+2026-12-07T09:39:07Z,nextbike_ms:543355971,Fortuna,5,0,,1,1,,2026-12-07T09:38:58Z,ok
+2026-12-07T09:39:07Z,nextbike_ms:531179604,Giacomettistrasse,3,0,,1,1,,2026-12-07T09:38:58Z,ok
+2026-12-07T09:39:07Z,nextbike_ms:596097211,Hof Masans,9,0,,1,1,,2026-12-07T09:38:58Z,ok
+2026-12-07T09:39:07Z,nextbike_ms:417914652,Kantonsschule Plessur,7,1,,1,1,8,2026-12-07T09:38:58Z,ok
+2026-12-07T09:39:07Z,nextbike_ms:417915688,Naturmuseum,5,3,,1,1,8,2026-12-07T09:38:58Z,ok
+2026-12-07T09:39:07Z,nextbike_ms:417905945,Postplatz,4,7,,1,1,12,2026-12-07T09:38:58Z,ok
+2026-12-07T09:41:20Z,nextbike_ms:478307351,Bahnhofplatz,8,7,,1,1,16,2026-12-07T09:41:01Z,ok
