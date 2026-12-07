@@ -1404,3 +1404,16 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T17:03:23Z,nextbike_ms:596097211,Hof Masans,11,0,,1,1,,2026-12-07T17:02:06Z,ok
 2026-12-07T17:03:23Z,nextbike_ms:417912208,Obere Au,19,5,,1,1,12,2026-12-07T17:02:06Z,ok
 2026-12-07T17:03:23Z,nextbike_ms:543355750,Pulvermühle,6,0,,1,1,,2026-12-07T17:02:06Z,ok
+2026-12-07T17:05:38Z,nextbike_ms:417916321,Bahnhof Nord  ,12,0,,1,1,12,2026-12-07T17:05:07Z,ok
+2026-12-07T17:05:38Z,nextbike_ms:417916629,Bahnhof Süd,3,8,,1,1,12,2026-12-07T17:05:07Z,ok
+2026-12-07T17:05:38Z,nextbike_ms:637502967,Böschenstrasse,4,0,,1,1,,2026-12-07T17:05:07Z,ok
+2026-12-07T17:05:38Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,4,3,,1,1,8,2026-12-07T17:05:07Z,ok
+2026-12-07T17:05:38Z,nextbike_ms:543355971,Fortuna,9,0,,1,1,,2026-12-07T17:05:07Z,ok
+2026-12-07T17:05:38Z,nextbike_ms:417915688,Naturmuseum,2,5,,1,1,8,2026-12-07T17:05:07Z,ok
+2026-12-07T17:05:38Z,nextbike_ms:417913915,Obertor,3,4,,1,1,8,2026-12-07T17:05:07Z,ok
+2026-12-07T17:05:38Z,nextbike_ms:417913038,Stadthaus Chur,1,9,,1,1,10,2026-12-07T17:05:07Z,ok
+2026-12-07T17:09:01Z,nextbike_ms:478307351,Bahnhofplatz,17,0,,1,1,16,2026-12-07T17:07:11Z,ok
+2026-12-07T17:09:01Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,2,3,,1,1,8,2026-12-07T17:07:11Z,ok
+2026-12-07T17:09:01Z,nextbike_ms:417915688,Naturmuseum,2,6,,1,1,8,2026-12-07T17:07:11Z,ok
+2026-12-07T17:09:01Z,nextbike_ms:417913915,Obertor,2,5,,1,1,8,2026-12-07T17:07:11Z,ok
+2026-12-07T17:09:01Z,nextbike_ms:417913038,Stadthaus Chur,0,10,,1,1,10,2026-12-07T17:07:11Z,ok
