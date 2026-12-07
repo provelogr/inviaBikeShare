@@ -1154,3 +1154,16 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T12:51:43Z,nextbike_ms:417913915,Obertor,8,0,,1,1,8,2026-12-07T12:50:59Z,ok
 2026-12-07T12:51:43Z,nextbike_ms:508827466,Sommeraustrasse,7,1,,1,1,8,2026-12-07T12:50:59Z,ok
 2026-12-07T12:52:48Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,8,0,,1,1,8,2026-12-07T12:51:59Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:417916321,Bahnhof Nord  ,8,4,,1,1,12,2026-12-07T13:07:15Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:417916629,Bahnhof Süd,6,5,,1,1,12,2026-12-07T13:07:15Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:478307351,Bahnhofplatz,7,8,,1,1,16,2026-12-07T13:07:15Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,9,0,,1,1,8,2026-12-07T13:07:15Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:508827429,Fontana Spital ,5,3,,1,1,8,2026-12-07T13:07:15Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:417914293,GBC,3,1,,1,1,6,2026-12-07T13:07:15Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:417914652,Kantonsschule Plessur,0,4,,1,1,8,2026-12-07T13:07:15Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:417915048,Karlihof,0,8,,1,1,8,2026-12-07T13:07:15Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:417913915,Obertor,10,0,,1,1,8,2026-12-07T13:07:15Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:417905945,Postplatz,1,10,,1,1,12,2026-12-07T13:07:15Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:611402703,Pro Velo GR,0,0,,1,1,,2026-12-07T13:07:15Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:543355750,Pulvermühle,3,0,,1,1,,2026-12-07T13:07:15Z,ok
+2026-12-07T13:09:06Z,nextbike_ms:417915385,sinergia,2,7,,1,1,8,2026-12-07T13:07:15Z,ok
