@@ -999,3 +999,8 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T09:13:23Z,nextbike_ms:417916629,Bahnhof Süd,2,10,,1,1,12,2026-12-07T09:12:31Z,ok
 2026-12-07T09:13:23Z,nextbike_ms:611402808,Saluferstrasse,0,0,,1,1,,2026-12-07T09:12:31Z,ok
 2026-12-07T09:15:35Z,nextbike_ms:417913915,Obertor,0,7,,1,1,8,2026-12-07T09:14:35Z,ok
+2026-12-07T09:17:50Z,nextbike_ms:584263141,Plantahof,10,0,,1,1,,2026-12-07T09:16:37Z,ok
+2026-12-07T09:22:16Z,nextbike_ms:584262876,Bahnhof Landquart,5,0,,1,1,,2026-12-07T09:21:36Z,ok
+2026-12-07T09:22:16Z,nextbike_ms:417904746,FHGR Comercialstrasse,6,0,,1,1,6,2026-12-07T09:21:36Z,ok
+2026-12-07T09:22:16Z,nextbike_ms:531179604,Giacomettistrasse,4,0,,1,1,,2026-12-07T09:21:36Z,ok
+2026-12-07T09:22:16Z,nextbike_ms:417915385,sinergia,4,7,,1,1,8,2026-12-07T09:21:36Z,ok
