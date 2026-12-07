@@ -1551,3 +1551,23 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T20:28:11Z,nextbike_ms:508827466,Sommeraustrasse,2,5,,1,1,8,2026-12-07T19:57:59Z,ok
 2026-12-07T20:28:11Z,nextbike_ms:417913038,Stadthaus Chur,0,10,,1,1,10,2026-12-07T19:57:59Z,ok
 2026-12-07T20:28:11Z,nextbike_ms:417915385,sinergia,3,7,,1,1,8,2026-12-07T19:57:59Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:478307351,Bahnhofplatz,15,0,,1,1,16,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,1,1,,1,1,4,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:541797590,Calanda Felsberg,10,0,,1,1,,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,2,6,,1,1,8,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:637502523,Giacomettistrasse Ost,10,0,,1,1,,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:596097211,Hof Masans,10,0,,1,1,,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:596097533,Kornplatz,4,0,,1,1,,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:596097507,Kurfirsten,1,0,,1,1,,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:541797442,Lacuna,8,0,,1,1,8,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:417912208,Obere Au,13,7,,1,1,12,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:417913915,Obertor,7,0,,1,1,8,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:417910525,PHGR Campus,5,3,,1,1,8,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:508827466,Sommeraustrasse,1,6,,1,1,8,2026-12-07T21:03:02Z,ok
+2026-12-07T21:04:13Z,nextbike_ms:417913038,Stadthaus Chur,1,9,,1,1,10,2026-12-07T21:03:02Z,ok
+2026-12-07T21:06:24Z,nextbike_ms:417913038,Stadthaus Chur,0,10,,1,1,10,2026-12-07T21:05:02Z,ok
+2026-12-07T21:07:29Z,nextbike_ms:543355971,Fortuna,14,0,,1,1,,2026-12-07T21:06:03Z,ok
+2026-12-07T21:07:29Z,nextbike_ms:417914293,GBC,3,1,,1,1,6,2026-12-07T21:06:03Z,ok
+2026-12-07T21:07:29Z,nextbike_ms:417915385,sinergia,2,7,,1,1,8,2026-12-07T21:06:03Z,ok
+2026-12-07T21:10:45Z,nextbike_ms:417916321,Bahnhof Nord  ,3,7,,1,1,12,2026-12-07T21:09:07Z,ok
+2026-12-07T21:12:55Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,1,7,,1,1,8,2026-12-07T21:11:07Z,ok
