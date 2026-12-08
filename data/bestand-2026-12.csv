@@ -1611,3 +1611,8 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-08T00:54:42Z,nextbike_ms:543355750,Pulvermühle,3,0,,1,1,,2026-12-08T00:53:52Z,ok
 2026-12-08T01:10:57Z,nextbike_ms:417913915,Obertor,6,1,,1,1,8,2026-12-08T01:10:07Z,ok
 2026-12-08T02:20:56Z,nextbike_ms:531179983,EHL Passugg,1,5,,1,1,6,2026-12-08T01:35:34Z,ok
+2026-12-08T02:39:38Z,nextbike_ms:417916321,Bahnhof Nord  ,5,5,,1,1,12,2026-12-08T02:38:36Z,ok
+2026-12-08T02:39:38Z,nextbike_ms:417917076,Cadonaustrasse,6,0,,1,1,6,2026-12-08T02:38:36Z,ok
+2026-12-08T02:39:38Z,nextbike_ms:541797442,Lacuna,6,0,,1,1,8,2026-12-08T02:38:36Z,ok
+2026-12-08T02:39:38Z,nextbike_ms:417913915,Obertor,7,0,,1,1,8,2026-12-08T02:38:36Z,ok
+2026-12-08T02:39:38Z,nextbike_ms:543355750,Pulvermühle,4,0,,1,1,,2026-12-08T02:38:36Z,ok
