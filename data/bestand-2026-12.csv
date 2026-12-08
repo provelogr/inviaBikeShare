@@ -1641,3 +1641,10 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-08T05:02:04Z,nextbike_ms:478307351,Bahnhofplatz,17,0,,1,1,16,2026-12-08T05:00:50Z,ok
 2026-12-08T05:02:04Z,nextbike_ms:541797442,Lacuna,3,2,,1,1,8,2026-12-08T05:00:50Z,ok
 2026-12-08T05:04:21Z,nextbike_ms:417911802,Brambrüeschbahn,7,0,,1,1,,2026-12-08T05:02:55Z,ok
+2026-12-08T05:06:40Z,nextbike_ms:417916321,Bahnhof Nord  ,9,0,,1,1,12,2026-12-08T05:04:57Z,ok
+2026-12-08T05:06:40Z,nextbike_ms:417910879,Kantonsspital Graubünden,2,8,,1,1,12,2026-12-08T05:04:57Z,ok
+2026-12-08T05:07:49Z,nextbike_ms:543355895,Austrasse,7,2,,1,1,12,2026-12-08T05:06:57Z,ok
+2026-12-08T05:07:49Z,nextbike_ms:611402808,Saluferstrasse,3,0,,1,1,,2026-12-08T05:06:57Z,ok
+2026-12-08T05:12:26Z,nextbike_ms:478307351,Bahnhofplatz,16,0,,1,1,16,2026-12-08T05:11:02Z,ok
+2026-12-08T05:12:26Z,nextbike_ms:417910879,Kantonsspital Graubünden,3,7,,1,1,12,2026-12-08T05:11:02Z,ok
+2026-12-08T05:14:42Z,nextbike_ms:417916321,Bahnhof Nord  ,10,0,,1,1,12,2026-12-08T05:13:02Z,ok
