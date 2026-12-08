@@ -2237,3 +2237,13 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-08T20:06:30Z,nextbike_ms:417916007,Neumühle,1,9,,1,1,10,2026-12-08T20:04:55Z,ok
 2026-12-08T20:08:40Z,nextbike_ms:541797442,Lacuna,6,2,,1,1,8,2026-12-08T20:06:57Z,ok
 2026-12-08T20:09:45Z,nextbike_ms:478307351,Bahnhofplatz,6,6,,1,1,16,2026-12-08T20:09:01Z,ok
+2026-12-08T20:29:21Z,nextbike_ms:417916321,Bahnhof Nord  ,13,0,,1,1,12,2026-12-08T20:28:09Z,ok
+2026-12-08T20:29:21Z,nextbike_ms:417911802,Brambrüeschbahn,1,0,,1,1,,2026-12-08T20:28:09Z,ok
+2026-12-08T20:29:21Z,nextbike_ms:417904746,FHGR Comercialstrasse,5,0,,1,1,6,2026-12-08T20:28:09Z,ok
+2026-12-08T20:29:21Z,nextbike_ms:417914652,Kantonsschule Plessur,0,8,,1,1,8,2026-12-08T20:28:09Z,ok
+2026-12-08T20:29:21Z,nextbike_ms:417915048,Karlihof,2,6,,1,1,8,2026-12-08T20:28:09Z,ok
+2026-12-08T20:29:21Z,nextbike_ms:596097121,Kornquader,10,0,,1,1,,2026-12-08T20:28:09Z,ok
+2026-12-08T20:29:21Z,nextbike_ms:596097507,Kurfirsten,6,0,,1,1,,2026-12-08T20:28:09Z,ok
+2026-12-08T20:29:21Z,nextbike_ms:417913915,Obertor,5,3,,1,1,8,2026-12-08T20:28:09Z,ok
+2026-12-08T20:29:21Z,nextbike_ms:417905945,Postplatz,11,1,,1,1,12,2026-12-08T20:28:09Z,ok
+2026-12-08T20:29:21Z,nextbike_ms:611402808,Saluferstrasse,3,0,,1,1,,2026-12-08T20:28:09Z,ok
