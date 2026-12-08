@@ -1604,3 +1604,7 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T23:18:36Z,nextbike_ms:417916007,Neumühle,4,6,,1,1,10,2026-12-07T23:16:12Z,ok
 2026-12-07T23:18:36Z,nextbike_ms:417913915,Obertor,7,0,,1,1,8,2026-12-07T23:16:12Z,ok
 2026-12-07T23:18:36Z,nextbike_ms:417910525,PHGR Campus,4,4,,1,1,8,2026-12-07T23:16:12Z,ok
+2026-12-08T00:48:12Z,nextbike_ms:543355895,Austrasse,10,1,,1,1,12,2026-12-08T00:46:46Z,ok
+2026-12-08T00:48:12Z,nextbike_ms:478307351,Bahnhofplatz,15,1,,1,1,16,2026-12-08T00:46:46Z,ok
+2026-12-08T00:48:12Z,nextbike_ms:637502523,Giacomettistrasse Ost,12,0,,1,1,,2026-12-08T00:46:46Z,ok
+2026-12-08T00:48:12Z,nextbike_ms:596097507,Kurfirsten,0,0,,1,1,,2026-12-08T00:46:46Z,ok
