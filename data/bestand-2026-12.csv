@@ -1631,3 +1631,13 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-08T04:44:54Z,nextbike_ms:531179604,Giacomettistrasse,10,0,,1,1,,2026-12-08T04:43:42Z,ok
 2026-12-08T04:44:54Z,nextbike_ms:417913038,Stadthaus Chur,2,8,,1,1,10,2026-12-08T04:43:42Z,ok
 2026-12-08T04:49:28Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,1,7,,1,1,8,2026-12-08T04:47:44Z,ok
+2026-12-08T04:52:56Z,nextbike_ms:543355971,Fortuna,12,0,,1,1,,2026-12-08T04:51:43Z,ok
+2026-12-08T04:55:13Z,nextbike_ms:417916629,Bahnhof Süd,3,7,,1,1,12,2026-12-08T04:53:47Z,ok
+2026-12-08T04:57:29Z,nextbike_ms:611402808,Saluferstrasse,4,0,,1,1,,2026-12-08T04:55:47Z,ok
+2026-12-08T05:00:56Z,nextbike_ms:543355895,Austrasse,9,1,,1,1,12,2026-12-08T04:59:53Z,ok
+2026-12-08T05:00:56Z,nextbike_ms:417916629,Bahnhof Süd,3,8,,1,1,12,2026-12-08T04:59:53Z,ok
+2026-12-08T05:02:04Z,nextbike_ms:543355895,Austrasse,7,1,,1,1,12,2026-12-08T05:00:50Z,ok
+2026-12-08T05:02:04Z,nextbike_ms:543355845,Bahnhof Wiesental,3,4,,1,1,10,2026-12-08T05:00:50Z,ok
+2026-12-08T05:02:04Z,nextbike_ms:478307351,Bahnhofplatz,17,0,,1,1,16,2026-12-08T05:00:50Z,ok
+2026-12-08T05:02:04Z,nextbike_ms:541797442,Lacuna,3,2,,1,1,8,2026-12-08T05:00:50Z,ok
+2026-12-08T05:04:21Z,nextbike_ms:417911802,Brambrüeschbahn,7,0,,1,1,,2026-12-08T05:02:55Z,ok
