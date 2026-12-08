@@ -1866,3 +1866,32 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-08T12:54:44Z,nextbike_ms:417913915,Obertor,6,2,,1,1,8,2026-12-08T12:53:14Z,ok
 2026-12-08T12:54:44Z,nextbike_ms:417913038,Stadthaus Chur,8,8,,1,1,10,2026-12-08T12:53:14Z,ok
 2026-12-08T12:54:44Z,nextbike_ms:417915385,sinergia,10,4,,1,1,8,2026-12-08T12:53:14Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:637502938,Bahnhof Chur West,4,0,,1,1,,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417916321,Bahnhof Nord  ,2,10,,1,1,12,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:543355845,Bahnhof Wiesental,3,7,,1,1,10,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:478307351,Bahnhofplatz,6,9,,1,1,16,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,5,0,,1,1,4,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417911802,Brambrüeschbahn,2,0,,1,1,,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417904746,FHGR Comercialstrasse,6,0,,1,1,6,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,11,0,,1,1,8,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:508827429,Fontana Spital ,4,4,,1,1,8,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417914293,GBC,4,0,,1,1,6,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:531180168,Haldenstein,4,6,,1,1,6,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417914652,Kantonsschule Plessur,3,3,,1,1,8,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417910879,Kantonsspital Graubünden,12,0,,1,1,12,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417915048,Karlihof,7,1,,1,1,8,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:596097533,Kornplatz,7,0,,1,1,,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:596097121,Kornquader,7,0,,1,1,,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:596097507,Kurfirsten,7,0,,1,1,,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:541797442,Lacuna,4,4,,1,1,8,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:596097523,Loestrasse,2,0,,1,1,,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417915688,Naturmuseum,7,1,,1,1,8,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417916007,Neumühle,2,8,,1,1,10,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417912208,Obere Au,3,9,,1,1,12,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417913915,Obertor,7,1,,1,1,8,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417905945,Postplatz,5,7,,1,1,12,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:637503023,Rheinfelsstrasse,0,0,,1,1,,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:611402808,Saluferstrasse,1,0,,1,1,,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:508827466,Sommeraustrasse,7,1,,1,1,8,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417913038,Stadthaus Chur,7,3,,1,1,10,2026-12-08T13:55:23Z,ok
+2026-12-08T14:05:15Z,nextbike_ms:417915385,sinergia,7,5,,1,1,8,2026-12-08T13:55:23Z,ok
