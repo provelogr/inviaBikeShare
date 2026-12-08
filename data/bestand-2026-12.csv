@@ -1616,3 +1616,18 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-08T02:39:38Z,nextbike_ms:541797442,Lacuna,6,0,,1,1,8,2026-12-08T02:38:36Z,ok
 2026-12-08T02:39:38Z,nextbike_ms:417913915,Obertor,7,0,,1,1,8,2026-12-08T02:38:36Z,ok
 2026-12-08T02:39:38Z,nextbike_ms:543355750,Pulvermühle,4,0,,1,1,,2026-12-08T02:38:36Z,ok
+2026-12-08T04:41:28Z,nextbike_ms:417916321,Bahnhof Nord  ,7,1,,1,1,12,2026-12-08T04:39:32Z,ok
+2026-12-08T04:41:28Z,nextbike_ms:478307351,Bahnhofplatz,16,0,,1,1,16,2026-12-08T04:39:32Z,ok
+2026-12-08T04:41:28Z,nextbike_ms:531179604,Giacomettistrasse,11,0,,1,1,,2026-12-08T04:39:32Z,ok
+2026-12-08T04:41:28Z,nextbike_ms:637502523,Giacomettistrasse Ost,11,0,,1,1,,2026-12-08T04:39:32Z,ok
+2026-12-08T04:41:28Z,nextbike_ms:611402552,Haldenstein Schule,8,0,,1,1,,2026-12-08T04:39:32Z,ok
+2026-12-08T04:41:28Z,nextbike_ms:417910879,Kantonsspital Graubünden,1,9,,1,1,12,2026-12-08T04:39:32Z,ok
+2026-12-08T04:41:28Z,nextbike_ms:541797442,Lacuna,5,0,,1,1,8,2026-12-08T04:39:32Z,ok
+2026-12-08T04:41:28Z,nextbike_ms:417916007,Neumühle,2,6,,1,1,10,2026-12-08T04:39:32Z,ok
+2026-12-08T04:41:28Z,nextbike_ms:543355750,Pulvermühle,2,0,,1,1,,2026-12-08T04:39:32Z,ok
+2026-12-08T04:43:45Z,nextbike_ms:541797442,Lacuna,4,1,,1,1,8,2026-12-08T04:41:32Z,ok
+2026-12-08T04:44:54Z,nextbike_ms:417916321,Bahnhof Nord  ,8,0,,1,1,12,2026-12-08T04:43:42Z,ok
+2026-12-08T04:44:54Z,nextbike_ms:543355845,Bahnhof Wiesental,3,3,,1,1,10,2026-12-08T04:43:42Z,ok
+2026-12-08T04:44:54Z,nextbike_ms:531179604,Giacomettistrasse,10,0,,1,1,,2026-12-08T04:43:42Z,ok
+2026-12-08T04:44:54Z,nextbike_ms:417913038,Stadthaus Chur,2,8,,1,1,10,2026-12-08T04:43:42Z,ok
+2026-12-08T04:49:28Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,1,7,,1,1,8,2026-12-08T04:47:44Z,ok
