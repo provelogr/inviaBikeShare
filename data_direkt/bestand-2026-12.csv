@@ -1398,3 +1398,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-08T00:40:42Z,637502523,Giacomettistrasse Ost,12,0,E:3;V:9,1,1,,2026-12-08T00:40:38Z,ok
 2026-12-08T00:40:42Z,596097507,Kurfirsten,0,0,,1,1,,2026-12-08T00:40:38Z,ok
 2026-12-08T00:46:06Z,543355895,Austrasse,10,1,E:7;V:3,1,1,12,2026-12-08T00:45:41Z,ok
+2026-12-08T00:54:45Z,543355750,Pulvermühle,3,0,E:3,1,1,,2026-12-08T00:53:52Z,ok
