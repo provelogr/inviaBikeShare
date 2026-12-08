@@ -1609,3 +1609,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-08T00:48:12Z,nextbike_ms:637502523,Giacomettistrasse Ost,12,0,,1,1,,2026-12-08T00:46:46Z,ok
 2026-12-08T00:48:12Z,nextbike_ms:596097507,Kurfirsten,0,0,,1,1,,2026-12-08T00:46:46Z,ok
 2026-12-08T00:54:42Z,nextbike_ms:543355750,Pulvermühle,3,0,,1,1,,2026-12-08T00:53:52Z,ok
+2026-12-08T01:10:57Z,nextbike_ms:417913915,Obertor,6,1,,1,1,8,2026-12-08T01:10:07Z,ok
