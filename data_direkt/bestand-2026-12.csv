@@ -1394,3 +1394,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-07T22:49:37Z,417910879,Kantonsspital Graubünden,0,10,,1,1,12,2026-12-07T22:48:48Z,ok
 2026-12-07T22:51:52Z,417915688,Naturmuseum,3,5,E:3,1,1,8,2026-12-07T22:51:53Z,ok
 2026-12-07T22:54:05Z,543355936,Bahnhof Felsberg,6,0,E:4;V:2,1,1,,2026-12-07T22:53:51Z,ok
+2026-12-08T00:36:21Z,478307351,Bahnhofplatz,15,1,E:11;V:4,1,1,16,2026-12-08T00:35:34Z,ok
