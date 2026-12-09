@@ -2606,3 +2606,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-08T23:53:39Z,417916007,Neumühle,3,7,E:1;V:2,1,1,10,2026-12-08T23:53:33Z,ok
 2026-12-08T23:53:39Z,417913915,Obertor,3,5,E:1;V:2,1,1,8,2026-12-08T23:53:33Z,ok
 2026-12-09T00:04:48Z,417910879,Kantonsspital Graubünden,0,11,,1,1,12,2026-12-09T00:04:45Z,ok
+2026-12-09T00:29:20Z,417910879,Kantonsspital Graubünden,1,11,E:1,1,1,12,2026-12-09T00:29:08Z,ok
+2026-12-09T00:37:08Z,417910879,Kantonsspital Graubünden,0,11,,1,1,12,2026-12-09T00:36:15Z,ok
