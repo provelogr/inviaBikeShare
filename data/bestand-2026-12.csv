@@ -2323,3 +2323,8 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-09T00:37:04Z,nextbike_ms:417910879,Kantonsspital Graubünden,0,11,,1,1,12,2026-12-09T00:36:15Z,ok
 2026-12-09T01:50:48Z,nextbike_ms:417916321,Bahnhof Nord  ,10,1,,1,1,12,2026-12-09T01:46:26Z,ok
 2026-12-09T01:50:48Z,nextbike_ms:417913915,Obertor,4,4,,1,1,8,2026-12-09T01:46:26Z,ok
+2026-12-09T03:48:02Z,nextbike_ms:417917076,Cadonaustrasse,4,2,,1,1,6,2026-12-09T03:22:49Z,ok
+2026-12-09T03:48:02Z,nextbike_ms:611402854,Dorfplatz Malans,3,0,,1,1,,2026-12-09T03:22:49Z,ok
+2026-12-09T03:48:02Z,nextbike_ms:584263090,Forum Ried,6,0,,1,1,,2026-12-09T03:22:49Z,ok
+2026-12-09T03:48:02Z,nextbike_ms:417910879,Kantonsspital Graubünden,1,11,,1,1,12,2026-12-09T03:22:49Z,ok
+2026-12-09T03:48:02Z,nextbike_ms:541797442,Lacuna,8,0,,1,1,8,2026-12-09T03:22:49Z,ok
