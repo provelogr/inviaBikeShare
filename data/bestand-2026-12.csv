@@ -2612,3 +2612,6 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-09T21:29:57Z,nextbike_ms:417913915,Obertor,1,7,,1,1,8,2026-12-09T21:28:55Z,ok
 2026-12-09T21:29:57Z,nextbike_ms:596097490,Werkhof Chur,5,0,,1,1,,2026-12-09T21:28:55Z,ok
 2026-12-09T21:33:14Z,nextbike_ms:417916007,Neumühle,3,7,,1,1,10,2026-12-09T21:32:00Z,ok
+2026-12-09T21:39:50Z,nextbike_ms:417916321,Bahnhof Nord  ,0,12,,1,1,12,2026-12-09T21:39:04Z,ok
+2026-12-09T21:39:50Z,nextbike_ms:596097211,Hof Masans,6,0,,1,1,,2026-12-09T21:39:04Z,ok
+2026-12-09T21:39:50Z,nextbike_ms:637503023,Rheinfelsstrasse,7,0,,1,1,,2026-12-09T21:39:04Z,ok
