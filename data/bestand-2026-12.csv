@@ -2328,3 +2328,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-09T03:48:02Z,nextbike_ms:584263090,Forum Ried,6,0,,1,1,,2026-12-09T03:22:49Z,ok
 2026-12-09T03:48:02Z,nextbike_ms:417910879,Kantonsspital Graubünden,1,11,,1,1,12,2026-12-09T03:22:49Z,ok
 2026-12-09T03:48:02Z,nextbike_ms:541797442,Lacuna,8,0,,1,1,8,2026-12-09T03:22:49Z,ok
+2026-12-09T04:10:25Z,nextbike_ms:596097507,Kurfirsten,7,0,,1,1,,2026-12-09T04:08:38Z,ok
+2026-12-09T04:17:07Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,1,7,,1,1,8,2026-12-09T04:15:40Z,ok
