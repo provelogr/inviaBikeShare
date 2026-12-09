@@ -2497,3 +2497,25 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-09T16:11:10Z,nextbike_ms:478307351,Bahnhofplatz,15,1,,1,1,16,2026-12-09T16:09:44Z,ok
 2026-12-09T16:11:10Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,1,7,,1,1,8,2026-12-09T16:09:44Z,ok
 2026-12-09T16:11:10Z,nextbike_ms:531179604,Giacomettistrasse,9,0,,1,1,,2026-12-09T16:09:44Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:543355895,Austrasse,8,4,,1,1,12,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417916321,Bahnhof Nord  ,9,3,,1,1,12,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417916629,Bahnhof Süd,11,1,,1,1,12,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417904746,FHGR Comercialstrasse,3,3,,1,1,6,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,0,8,,1,1,8,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:508827429,Fontana Spital ,4,3,,1,1,8,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:543355971,Fortuna,5,0,,1,1,,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:531179604,Giacomettistrasse,11,0,,1,1,,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:596097211,Hof Masans,4,0,,1,1,,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417914652,Kantonsschule Plessur,0,5,,1,1,8,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417910879,Kantonsspital Graubünden,0,8,,1,1,12,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417915048,Karlihof,3,4,,1,1,8,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417915688,Naturmuseum,6,2,,1,1,8,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417916007,Neumühle,3,7,,1,1,10,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417912208,Obere Au,9,7,,1,1,12,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417913915,Obertor,0,6,,1,1,8,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417910525,PHGR Campus,1,5,,1,1,8,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:584263141,Plantahof,8,0,,1,1,,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417905945,Postplatz,5,5,,1,1,12,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:584262949,RhB Ringstrasse,1,0,,1,1,,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:637502997,Richtstrasse,5,0,,1,1,,2026-12-09T16:25:58Z,ok
+2026-12-09T16:27:27Z,nextbike_ms:417913038,Stadthaus Chur,1,9,,1,1,10,2026-12-09T16:25:58Z,ok
