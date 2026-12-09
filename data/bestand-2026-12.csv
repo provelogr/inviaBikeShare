@@ -2593,3 +2593,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-09T20:08:22Z,nextbike_ms:417910879,Kantonsspital Graubünden,1,11,,1,1,12,2026-12-09T20:07:35Z,ok
 2026-12-09T20:08:22Z,nextbike_ms:543355750,Pulvermühle,8,0,,1,1,,2026-12-09T20:07:35Z,ok
 2026-12-09T20:12:10Z,nextbike_ms:417916321,Bahnhof Nord  ,6,6,,1,1,12,2026-12-09T20:10:38Z,ok
+2026-12-09T20:19:44Z,nextbike_ms:417916321,Bahnhof Nord  ,5,7,,1,1,12,2026-12-09T20:17:45Z,ok
