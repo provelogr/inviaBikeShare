@@ -2614,3 +2614,6 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-09T01:58:41Z,541797442,Lacuna,8,0,E:6;V:2,1,1,8,2026-12-09T01:58:36Z,ok
 2026-12-09T02:02:02Z,417910879,Kantonsspital Graubünden,0,11,,1,1,12,2026-12-09T02:01:40Z,ok
 2026-12-09T02:04:16Z,611402854,Dorfplatz Malans,3,0,E:3,1,1,,2026-12-09T02:03:38Z,ok
+2026-12-09T02:08:46Z,417917076,Cadonaustrasse,4,2,E:4,1,1,6,2026-12-09T02:08:42Z,ok
+2026-12-09T02:11:00Z,417910879,Kantonsspital Graubünden,1,11,E:1,1,1,12,2026-12-09T02:10:47Z,ok
+2026-12-09T02:14:21Z,584263090,Forum Ried,6,0,E:6,1,1,,2026-12-09T02:13:52Z,ok
