@@ -2708,3 +2708,23 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-10T11:50:12Z,nextbike_ms:417910525,PHGR Campus,2,6,,1,1,8,2026-12-10T11:49:35Z,ok
 2026-12-10T11:50:12Z,nextbike_ms:543355750,Pulvermühle,6,0,,1,1,,2026-12-10T11:49:35Z,ok
 2026-12-10T11:50:12Z,nextbike_ms:417913038,Stadthaus Chur,6,8,,1,1,10,2026-12-10T11:49:35Z,ok
+2026-12-10T11:52:26Z,nextbike_ms:417904746,FHGR Comercialstrasse,7,0,,1,1,6,2026-12-10T11:51:37Z,ok
+2026-12-10T11:52:26Z,nextbike_ms:417910879,Kantonsspital Graubünden,7,4,,1,1,12,2026-12-10T11:51:37Z,ok
+2026-12-10T11:52:26Z,nextbike_ms:417915048,Karlihof,5,2,,1,1,8,2026-12-10T11:51:37Z,ok
+2026-12-10T11:52:26Z,nextbike_ms:417915688,Naturmuseum,4,4,,1,1,8,2026-12-10T11:51:37Z,ok
+2026-12-10T11:52:26Z,nextbike_ms:637502997,Richtstrasse,4,0,,1,1,,2026-12-10T11:51:37Z,ok
+2026-12-10T11:52:26Z,nextbike_ms:417913038,Stadthaus Chur,7,8,,1,1,10,2026-12-10T11:51:37Z,ok
+2026-12-10T11:54:41Z,nextbike_ms:417916629,Bahnhof Süd,7,5,,1,1,12,2026-12-10T11:53:40Z,ok
+2026-12-10T11:54:41Z,nextbike_ms:543355750,Pulvermühle,5,0,,1,1,,2026-12-10T11:53:40Z,ok
+2026-12-10T11:54:41Z,nextbike_ms:508827466,Sommeraustrasse,8,0,,1,1,8,2026-12-10T11:53:40Z,ok
+2026-12-10T11:55:47Z,nextbike_ms:416967588,Klinik Waldhaus,6,0,,1,1,6,2026-12-10T11:54:40Z,ok
+2026-12-10T11:55:47Z,nextbike_ms:596097490,Werkhof Chur,9,0,,1,1,,2026-12-10T11:54:40Z,ok
+2026-12-10T11:58:00Z,nextbike_ms:417910879,Kantonsspital Graubünden,8,3,,1,1,12,2026-12-10T11:55:42Z,ok
+2026-12-10T11:58:00Z,nextbike_ms:417911350,Kreuzspital,2,3,,1,1,6,2026-12-10T11:55:42Z,ok
+2026-12-10T11:58:00Z,nextbike_ms:417905945,Postplatz,6,6,,1,1,12,2026-12-10T11:55:42Z,ok
+2026-12-10T11:58:00Z,nextbike_ms:417913038,Stadthaus Chur,8,8,,1,1,10,2026-12-10T11:55:42Z,ok
+2026-12-10T11:59:07Z,nextbike_ms:416967588,Klinik Waldhaus,7,0,,1,1,6,2026-12-10T11:56:43Z,ok
+2026-12-10T11:59:07Z,nextbike_ms:596097121,Kornquader,2,0,,1,1,,2026-12-10T11:56:43Z,ok
+2026-12-10T11:59:07Z,nextbike_ms:417913915,Obertor,1,6,,1,1,8,2026-12-10T11:56:43Z,ok
+2026-12-10T11:59:07Z,nextbike_ms:417905945,Postplatz,7,5,,1,1,12,2026-12-10T11:56:43Z,ok
+2026-12-10T11:59:07Z,nextbike_ms:543355750,Pulvermühle,4,0,,1,1,,2026-12-10T11:56:43Z,ok
