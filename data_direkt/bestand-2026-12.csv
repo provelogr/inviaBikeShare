@@ -4669,3 +4669,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-10T19:33:48Z,543355971,Fortuna,2,0,V:2,1,1,,2026-12-10T19:33:08Z,ok
 2026-12-10T19:33:48Z,637503023,Rheinfelsstrasse,5,0,E:5,1,1,,2026-12-10T19:33:08Z,ok
 2026-12-10T19:39:13Z,417916321,Bahnhof Nord  ,9,3,E:8;V:1,1,1,12,2026-12-10T19:39:13Z,ok
+2026-12-10T19:44:38Z,417905201,FHGR Pulvermühlestrasse,3,3,E:2;V:1,1,1,8,2026-12-10T19:44:20Z,ok
+2026-12-10T19:45:45Z,417905201,FHGR Pulvermühlestrasse,4,3,E:3;V:1,1,1,8,2026-12-10T19:45:21Z,ok
