@@ -2950,3 +2950,7 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-10T21:40:18Z,nextbike_ms:508827429,Fontana Spital ,7,0,,1,1,8,2026-12-10T21:39:12Z,ok
 2026-12-10T21:40:18Z,nextbike_ms:417913038,Stadthaus Chur,7,8,,1,1,10,2026-12-10T21:39:12Z,ok
 2026-12-10T21:43:40Z,nextbike_ms:417904746,FHGR Comercialstrasse,2,4,,1,1,6,2026-12-10T21:42:15Z,ok
+2026-12-10T22:48:32Z,nextbike_ms:417916321,Bahnhof Nord  ,6,6,,1,1,12,2026-12-10T22:18:49Z,ok
+2026-12-10T22:48:32Z,nextbike_ms:531179604,Giacomettistrasse,15,0,,1,1,,2026-12-10T22:18:49Z,ok
+2026-12-10T22:48:32Z,nextbike_ms:543355750,Pulvermühle,4,0,,1,1,,2026-12-10T22:18:49Z,ok
+2026-12-10T22:48:32Z,nextbike_ms:417913038,Stadthaus Chur,6,8,,1,1,10,2026-12-10T22:18:49Z,ok
