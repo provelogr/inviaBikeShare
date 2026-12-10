@@ -2944,3 +2944,9 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-10T21:34:40Z,nextbike_ms:417915688,Naturmuseum,5,3,,1,1,8,2026-12-10T21:33:07Z,ok
 2026-12-10T21:36:54Z,nextbike_ms:417916321,Bahnhof Nord  ,7,5,,1,1,12,2026-12-10T21:35:07Z,ok
 2026-12-10T21:36:54Z,nextbike_ms:417904746,FHGR Comercialstrasse,3,3,,1,1,6,2026-12-10T21:35:07Z,ok
+2026-12-10T21:39:11Z,nextbike_ms:417904746,FHGR Comercialstrasse,2,3,,1,1,6,2026-12-10T21:37:10Z,ok
+2026-12-10T21:39:11Z,nextbike_ms:417913915,Obertor,8,0,,1,1,8,2026-12-10T21:37:10Z,ok
+2026-12-10T21:39:11Z,nextbike_ms:637503023,Rheinfelsstrasse,6,0,,1,1,,2026-12-10T21:37:10Z,ok
+2026-12-10T21:40:18Z,nextbike_ms:508827429,Fontana Spital ,7,0,,1,1,8,2026-12-10T21:39:12Z,ok
+2026-12-10T21:40:18Z,nextbike_ms:417913038,Stadthaus Chur,7,8,,1,1,10,2026-12-10T21:39:12Z,ok
+2026-12-10T21:43:40Z,nextbike_ms:417904746,FHGR Comercialstrasse,2,4,,1,1,6,2026-12-10T21:42:15Z,ok
