@@ -2631,3 +2631,15 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-10T01:17:42Z,nextbike_ms:543355750,Pulvermühle,9,0,,1,1,,2026-12-10T01:04:28Z,ok
 2026-12-10T01:17:42Z,nextbike_ms:637503023,Rheinfelsstrasse,5,0,,1,1,,2026-12-10T01:04:28Z,ok
 2026-12-10T01:17:42Z,nextbike_ms:541797537,Turnhalle Felsberg,5,0,,1,1,,2026-12-10T01:04:28Z,ok
+2026-12-10T05:11:35Z,nextbike_ms:543355895,Austrasse,10,1,,1,1,12,2026-12-10T04:35:16Z,ok
+2026-12-10T05:11:35Z,nextbike_ms:417916321,Bahnhof Nord  ,3,8,,1,1,12,2026-12-10T04:35:16Z,ok
+2026-12-10T05:11:35Z,nextbike_ms:478307351,Bahnhofplatz,13,3,,1,1,16,2026-12-10T04:35:16Z,ok
+2026-12-10T05:11:35Z,nextbike_ms:417911802,Brambrüeschbahn,5,0,,1,1,,2026-12-10T04:35:16Z,ok
+2026-12-10T05:11:35Z,nextbike_ms:417917076,Cadonaustrasse,4,2,,1,1,6,2026-12-10T04:35:16Z,ok
+2026-12-10T05:11:35Z,nextbike_ms:611402854,Dorfplatz Malans,2,0,,1,1,,2026-12-10T04:35:16Z,ok
+2026-12-10T05:11:35Z,nextbike_ms:584263090,Forum Ried,9,0,,1,1,,2026-12-10T04:35:16Z,ok
+2026-12-10T05:11:35Z,nextbike_ms:531179604,Giacomettistrasse,14,0,,1,1,,2026-12-10T04:35:16Z,ok
+2026-12-10T05:11:35Z,nextbike_ms:541797442,Lacuna,7,0,,1,1,8,2026-12-10T04:35:16Z,ok
+2026-12-10T05:11:35Z,nextbike_ms:417913915,Obertor,3,5,,1,1,8,2026-12-10T04:35:16Z,ok
+2026-12-10T05:11:35Z,nextbike_ms:584263141,Plantahof,5,0,,1,1,,2026-12-10T04:35:16Z,ok
+2026-12-10T05:11:35Z,nextbike_ms:543355750,Pulvermühle,8,0,,1,1,,2026-12-10T04:35:16Z,ok
