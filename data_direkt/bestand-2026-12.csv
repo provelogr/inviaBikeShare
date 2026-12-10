@@ -3814,3 +3814,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-10T03:22:06Z,417911802,Brambrüeschbahn,5,0,E:2;V:3,1,1,,2026-12-10T03:22:05Z,ok
 2026-12-10T03:23:12Z,417911802,Brambrüeschbahn,6,0,E:3;V:3,1,1,,2026-12-10T03:23:05Z,ok
 2026-12-10T03:24:17Z,417911802,Brambrüeschbahn,5,0,E:2;V:3,1,1,,2026-12-10T03:24:09Z,ok
+2026-12-10T03:32:58Z,417905201,FHGR Pulvermühlestrasse,3,5,E:3,1,1,8,2026-12-10T03:32:17Z,ok
+2026-12-10T03:34:03Z,417905201,FHGR Pulvermühlestrasse,2,6,E:2,1,1,8,2026-12-10T03:33:19Z,ok
