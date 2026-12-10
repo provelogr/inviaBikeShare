@@ -2931,3 +2931,16 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-10T21:05:35Z,nextbike_ms:596097507,Kurfirsten,6,0,,1,1,,2026-12-10T21:04:39Z,ok
 2026-12-10T21:17:53Z,nextbike_ms:417910879,Kantonsspital Graubünden,4,7,,1,1,12,2026-12-10T21:15:48Z,ok
 2026-12-10T21:20:07Z,nextbike_ms:417911802,Brambrüeschbahn,5,0,,1,1,,2026-12-10T21:17:49Z,ok
+2026-12-10T21:23:29Z,nextbike_ms:417910879,Kantonsspital Graubünden,3,7,,1,1,12,2026-12-10T21:21:52Z,ok
+2026-12-10T21:23:29Z,nextbike_ms:417913915,Obertor,7,1,,1,1,8,2026-12-10T21:21:52Z,ok
+2026-12-10T21:25:46Z,nextbike_ms:596097490,Werkhof Chur,7,0,,1,1,,2026-12-10T21:23:58Z,ok
+2026-12-10T21:29:06Z,nextbike_ms:417910879,Kantonsspital Graubünden,3,8,,1,1,12,2026-12-10T21:26:59Z,ok
+2026-12-10T21:30:13Z,nextbike_ms:478307351,Bahnhofplatz,13,3,,1,1,16,2026-12-10T21:29:03Z,ok
+2026-12-10T21:30:13Z,nextbike_ms:508827429,Fontana Spital ,6,1,,1,1,8,2026-12-10T21:29:03Z,ok
+2026-12-10T21:30:13Z,nextbike_ms:417910879,Kantonsspital Graubünden,2,9,,1,1,12,2026-12-10T21:29:03Z,ok
+2026-12-10T21:32:26Z,nextbike_ms:637502523,Giacomettistrasse Ost,9,0,,1,1,,2026-12-10T21:31:05Z,ok
+2026-12-10T21:32:26Z,nextbike_ms:417910879,Kantonsspital Graubünden,3,8,,1,1,12,2026-12-10T21:31:05Z,ok
+2026-12-10T21:34:40Z,nextbike_ms:417904746,FHGR Comercialstrasse,2,4,,1,1,6,2026-12-10T21:33:07Z,ok
+2026-12-10T21:34:40Z,nextbike_ms:417915688,Naturmuseum,5,3,,1,1,8,2026-12-10T21:33:07Z,ok
+2026-12-10T21:36:54Z,nextbike_ms:417916321,Bahnhof Nord  ,7,5,,1,1,12,2026-12-10T21:35:07Z,ok
+2026-12-10T21:36:54Z,nextbike_ms:417904746,FHGR Comercialstrasse,3,3,,1,1,6,2026-12-10T21:35:07Z,ok
