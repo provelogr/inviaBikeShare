@@ -2728,3 +2728,28 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-10T11:59:07Z,nextbike_ms:417913915,Obertor,1,6,,1,1,8,2026-12-10T11:56:43Z,ok
 2026-12-10T11:59:07Z,nextbike_ms:417905945,Postplatz,7,5,,1,1,12,2026-12-10T11:56:43Z,ok
 2026-12-10T11:59:07Z,nextbike_ms:543355750,Pulvermühle,4,0,,1,1,,2026-12-10T11:56:43Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:543355936,Bahnhof Felsberg,7,0,,1,1,,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417916321,Bahnhof Nord  ,2,10,,1,1,12,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417916629,Bahnhof Süd,4,8,,1,1,12,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:543355845,Bahnhof Wiesental,2,8,,1,1,10,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:478307351,Bahnhofplatz,9,7,,1,1,16,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,6,0,,1,1,4,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417904746,FHGR Comercialstrasse,10,0,,1,1,6,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,7,0,,1,1,8,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:508827429,Fontana Spital ,5,2,,1,1,8,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:543355971,Fortuna,5,0,,1,1,,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417914293,GBC,2,4,,1,1,6,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:531179604,Giacomettistrasse,7,0,,1,1,,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:637502523,Giacomettistrasse Ost,6,0,,1,1,,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:531180168,Haldenstein,8,6,,1,1,6,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417914652,Kantonsschule Plessur,1,7,,1,1,8,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417910879,Kantonsspital Graubünden,7,4,,1,1,12,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417915048,Karlihof,9,0,,1,1,8,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417911350,Kreuzspital,1,4,,1,1,6,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:596097507,Kurfirsten,1,0,,1,1,,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417913915,Obertor,0,7,,1,1,8,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417910525,PHGR Campus,4,4,,1,1,8,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:543355750,Pulvermühle,2,0,,1,1,,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:508827466,Sommeraustrasse,9,0,,1,1,8,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417913038,Stadthaus Chur,5,8,,1,1,10,2026-12-10T12:40:25Z,ok
+2026-12-10T13:01:19Z,nextbike_ms:417915385,sinergia,5,3,,1,1,8,2026-12-10T12:40:25Z,ok
