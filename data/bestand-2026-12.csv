@@ -2753,3 +2753,25 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-10T13:01:19Z,nextbike_ms:508827466,Sommeraustrasse,9,0,,1,1,8,2026-12-10T12:40:25Z,ok
 2026-12-10T13:01:19Z,nextbike_ms:417913038,Stadthaus Chur,5,8,,1,1,10,2026-12-10T12:40:25Z,ok
 2026-12-10T13:01:19Z,nextbike_ms:417915385,sinergia,5,3,,1,1,8,2026-12-10T12:40:25Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:417916629,Bahnhof Süd,5,7,,1,1,12,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:543355845,Bahnhof Wiesental,4,6,,1,1,10,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:417917076,Cadonaustrasse,3,2,,1,1,6,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:417904746,FHGR Comercialstrasse,11,0,,1,1,6,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:508827429,Fontana Spital ,5,3,,1,1,8,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:417914293,GBC,3,3,,1,1,6,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:531179604,Giacomettistrasse,6,0,,1,1,,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:531180168,Haldenstein,9,6,,1,1,6,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:417914652,Kantonsschule Plessur,4,4,,1,1,8,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:417910879,Kantonsspital Graubünden,8,3,,1,1,12,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:417915048,Karlihof,8,0,,1,1,8,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:596097121,Kornquader,1,0,,1,1,,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:417911350,Kreuzspital,1,5,,1,1,6,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:541797442,Lacuna,6,2,,1,1,8,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:596097523,Loestrasse,2,0,,1,1,,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:417912208,Obere Au,12,7,,1,1,12,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:417913915,Obertor,1,7,,1,1,8,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:417905945,Postplatz,8,4,,1,1,12,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:611402703,Pro Velo GR,5,0,,1,1,,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:637502997,Richtstrasse,2,0,,1,1,,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:508827466,Sommeraustrasse,8,0,,1,1,8,2026-12-10T13:26:11Z,ok
+2026-12-10T13:27:27Z,nextbike_ms:417915385,sinergia,4,4,,1,1,8,2026-12-10T13:26:11Z,ok
