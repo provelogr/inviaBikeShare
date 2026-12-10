@@ -2814,3 +2814,39 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-10T15:28:41Z,nextbike_ms:417913038,Stadthaus Chur,5,7,,1,1,10,2026-12-10T15:27:07Z,ok
 2026-12-10T15:28:41Z,nextbike_ms:541797537,Turnhalle Felsberg,6,0,,1,1,,2026-12-10T15:27:07Z,ok
 2026-12-10T15:28:41Z,nextbike_ms:417915385,sinergia,2,5,,1,1,8,2026-12-10T15:27:07Z,ok
+2026-12-10T15:30:54Z,nextbike_ms:417916321,Bahnhof Nord  ,8,4,,1,1,12,2026-12-10T15:29:10Z,ok
+2026-12-10T15:30:54Z,nextbike_ms:478307351,Bahnhofplatz,13,3,,1,1,16,2026-12-10T15:29:10Z,ok
+2026-12-10T15:30:54Z,nextbike_ms:417915688,Naturmuseum,6,2,,1,1,8,2026-12-10T15:29:10Z,ok
+2026-12-10T15:33:06Z,nextbike_ms:417915048,Karlihof,5,1,,1,1,8,2026-12-10T15:31:12Z,ok
+2026-12-10T15:33:06Z,nextbike_ms:417913038,Stadthaus Chur,3,8,,1,1,10,2026-12-10T15:31:12Z,ok
+2026-12-10T15:34:13Z,nextbike_ms:417910879,Kantonsspital Graubünden,3,6,,1,1,12,2026-12-10T15:33:15Z,ok
+2026-12-10T15:34:13Z,nextbike_ms:417916007,Neumühle,3,7,,1,1,10,2026-12-10T15:33:15Z,ok
+2026-12-10T15:34:13Z,nextbike_ms:417912208,Obere Au,11,7,,1,1,12,2026-12-10T15:33:15Z,ok
+2026-12-10T15:34:13Z,nextbike_ms:417910525,PHGR Campus,1,6,,1,1,8,2026-12-10T15:33:15Z,ok
+2026-12-10T15:34:13Z,nextbike_ms:417905945,Postplatz,4,5,,1,1,12,2026-12-10T15:33:15Z,ok
+2026-12-10T15:34:13Z,nextbike_ms:417913038,Stadthaus Chur,2,8,,1,1,10,2026-12-10T15:33:15Z,ok
+2026-12-10T15:37:30Z,nextbike_ms:417911802,Brambrüeschbahn,4,0,,1,1,,2026-12-10T15:36:19Z,ok
+2026-12-10T15:37:30Z,nextbike_ms:417904746,FHGR Comercialstrasse,3,0,,1,1,6,2026-12-10T15:36:19Z,ok
+2026-12-10T15:37:30Z,nextbike_ms:417915048,Karlihof,5,2,,1,1,8,2026-12-10T15:36:19Z,ok
+2026-12-10T15:37:30Z,nextbike_ms:417913038,Stadthaus Chur,3,8,,1,1,10,2026-12-10T15:36:19Z,ok
+2026-12-10T15:37:30Z,nextbike_ms:596097490,Werkhof Chur,8,0,,1,1,,2026-12-10T15:36:19Z,ok
+2026-12-10T15:37:30Z,nextbike_ms:417915385,sinergia,3,5,,1,1,8,2026-12-10T15:36:19Z,ok
+2026-12-10T15:39:42Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,5,0,,1,1,4,2026-12-10T15:38:21Z,ok
+2026-12-10T15:39:42Z,nextbike_ms:417910879,Kantonsspital Graubünden,4,6,,1,1,12,2026-12-10T15:38:21Z,ok
+2026-12-10T15:39:42Z,nextbike_ms:417915048,Karlihof,3,2,,1,1,8,2026-12-10T15:38:21Z,ok
+2026-12-10T15:39:42Z,nextbike_ms:417905945,Postplatz,3,5,,1,1,12,2026-12-10T15:38:21Z,ok
+2026-12-10T15:39:42Z,nextbike_ms:611402703,Pro Velo GR,3,0,,1,1,,2026-12-10T15:38:21Z,ok
+2026-12-10T15:39:42Z,nextbike_ms:611402808,Saluferstrasse,2,0,,1,1,,2026-12-10T15:38:21Z,ok
+2026-12-10T15:39:42Z,nextbike_ms:508827466,Sommeraustrasse,5,3,,1,1,8,2026-12-10T15:38:21Z,ok
+2026-12-10T15:39:42Z,nextbike_ms:417913038,Stadthaus Chur,5,8,,1,1,10,2026-12-10T15:38:21Z,ok
+2026-12-10T15:41:54Z,nextbike_ms:508827451,Bikewerkstatt Feschtland,4,0,,1,1,4,2026-12-10T15:40:24Z,ok
+2026-12-10T15:41:54Z,nextbike_ms:417910879,Kantonsspital Graubünden,3,7,,1,1,12,2026-12-10T15:40:24Z,ok
+2026-12-10T15:41:54Z,nextbike_ms:416967588,Klinik Waldhaus,2,4,,1,1,6,2026-12-10T15:40:24Z,ok
+2026-12-10T15:41:54Z,nextbike_ms:417905945,Postplatz,2,6,,1,1,12,2026-12-10T15:40:24Z,ok
+2026-12-10T15:44:06Z,nextbike_ms:417914293,GBC,4,2,,1,1,6,2026-12-10T15:42:23Z,ok
+2026-12-10T15:44:06Z,nextbike_ms:417910879,Kantonsspital Graubünden,4,6,,1,1,12,2026-12-10T15:42:23Z,ok
+2026-12-10T15:44:06Z,nextbike_ms:596097507,Kurfirsten,5,0,,1,1,,2026-12-10T15:42:23Z,ok
+2026-12-10T15:44:06Z,nextbike_ms:417905945,Postplatz,3,6,,1,1,12,2026-12-10T15:42:23Z,ok
+2026-12-10T15:45:12Z,nextbike_ms:417911802,Brambrüeschbahn,5,0,,1,1,,2026-12-10T15:43:24Z,ok
+2026-12-10T15:45:12Z,nextbike_ms:531179604,Giacomettistrasse,7,0,,1,1,,2026-12-10T15:43:24Z,ok
+2026-12-10T15:45:12Z,nextbike_ms:596097211,Hof Masans,4,0,,1,1,,2026-12-10T15:43:24Z,ok
