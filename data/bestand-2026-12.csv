@@ -2929,3 +2929,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-10T21:03:21Z,nextbike_ms:417911802,Brambrüeschbahn,5,0,,1,1,,2026-12-10T21:02:37Z,ok
 2026-12-10T21:05:35Z,nextbike_ms:417911802,Brambrüeschbahn,6,0,,1,1,,2026-12-10T21:04:39Z,ok
 2026-12-10T21:05:35Z,nextbike_ms:596097507,Kurfirsten,6,0,,1,1,,2026-12-10T21:04:39Z,ok
+2026-12-10T21:17:53Z,nextbike_ms:417910879,Kantonsspital Graubünden,4,7,,1,1,12,2026-12-10T21:15:48Z,ok
+2026-12-10T21:20:07Z,nextbike_ms:417911802,Brambrüeschbahn,5,0,,1,1,,2026-12-10T21:17:49Z,ok

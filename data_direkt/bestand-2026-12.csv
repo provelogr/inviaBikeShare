@@ -4691,3 +4691,7 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-10T21:03:25Z,417911802,Brambrüeschbahn,5,0,E:3;V:2,1,1,,2026-12-10T21:02:37Z,ok
 2026-12-10T21:04:32Z,417911802,Brambrüeschbahn,6,0,E:4;V:2,1,1,,2026-12-10T21:03:36Z,ok
 2026-12-10T21:05:39Z,596097507,Kurfirsten,6,0,E:5;V:1,1,1,,2026-12-10T21:05:39Z,ok
+2026-12-10T21:15:43Z,417910879,Kantonsspital Graubünden,4,7,E:2;V:2,1,1,12,2026-12-10T21:14:47Z,ok
+2026-12-10T21:16:50Z,417911802,Brambrüeschbahn,5,0,E:3;V:2,1,1,,2026-12-10T21:16:50Z,ok
+2026-12-10T21:21:18Z,417910879,Kantonsspital Graubünden,3,7,E:1;V:2,1,1,12,2026-12-10T21:20:52Z,ok
+2026-12-10T21:22:25Z,417913915,Obertor,7,1,E:7,1,1,8,2026-12-10T21:21:52Z,ok
