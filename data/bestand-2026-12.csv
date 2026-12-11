@@ -2973,3 +2973,10 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-11T01:32:19Z,nextbike_ms:541797442,Lacuna,9,0,,1,1,8,2026-12-11T01:31:01Z,ok
 2026-12-11T01:34:33Z,nextbike_ms:417913915,Obertor,4,3,,1,1,8,2026-12-11T01:33:01Z,ok
 2026-12-11T01:42:23Z,nextbike_ms:417910879,Kantonsspital Graubünden,5,6,,1,1,12,2026-12-11T01:41:12Z,ok
+2026-12-11T02:43:12Z,nextbike_ms:417916321,Bahnhof Nord  ,4,8,,1,1,12,2026-12-11T02:41:07Z,ok
+2026-12-11T02:43:12Z,nextbike_ms:611402854,Dorfplatz Malans,1,0,,1,1,,2026-12-11T02:41:07Z,ok
+2026-12-11T02:43:12Z,nextbike_ms:584263090,Forum Ried,9,0,,1,1,,2026-12-11T02:41:07Z,ok
+2026-12-11T02:43:12Z,nextbike_ms:531179604,Giacomettistrasse,16,0,,1,1,,2026-12-11T02:41:07Z,ok
+2026-12-11T02:43:12Z,nextbike_ms:543355750,Pulvermühle,5,0,,1,1,,2026-12-11T02:41:07Z,ok
+2026-12-11T02:45:22Z,nextbike_ms:417910879,Kantonsspital Graubünden,4,6,,1,1,12,2026-12-11T02:44:12Z,ok
+2026-12-11T02:52:03Z,nextbike_ms:417910879,Kantonsspital Graubünden,5,6,,1,1,12,2026-12-11T02:50:16Z,ok
