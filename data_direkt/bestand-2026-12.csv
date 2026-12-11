@@ -4920,3 +4920,7 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-11T08:40:44Z,417910879,Kantonsspital Graubünden,11,0,E:9;V:2,1,1,12,2026-12-11T08:40:41Z,ok
 2026-12-11T08:42:54Z,531180168,Haldenstein,6,6,E:4;V:2,1,1,6,2026-12-11T08:42:41Z,ok
 2026-12-11T08:42:54Z,417910879,Kantonsspital Graubünden,12,0,E:10;V:2,1,1,12,2026-12-11T08:42:41Z,ok
+2026-12-11T08:53:48Z,417910879,Kantonsspital Graubünden,11,0,E:9;V:2,1,1,12,2026-12-11T08:52:53Z,ok
+2026-12-11T09:00:19Z,611402552,Haldenstein Schule,5,0,E:3;V:2,1,1,,2026-12-11T09:00:01Z,ok
+2026-12-11T09:00:19Z,416967588,Klinik Waldhaus,0,4,,1,1,6,2026-12-11T09:00:01Z,ok
+2026-12-11T09:02:29Z,417910879,Kantonsspital Graubünden,12,0,E:10;V:2,1,1,12,2026-12-11T09:02:00Z,ok
