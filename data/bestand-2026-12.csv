@@ -2983,3 +2983,9 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-11T03:15:40Z,nextbike_ms:417910879,Kantonsspital Graubünden,4,6,,1,1,12,2026-12-11T03:14:17Z,ok
 2026-12-11T03:17:55Z,nextbike_ms:417910879,Kantonsspital Graubünden,5,6,,1,1,12,2026-12-11T03:16:22Z,ok
 2026-12-11T03:38:12Z,nextbike_ms:417910879,Kantonsspital Graubünden,4,6,,1,1,12,2026-12-11T03:37:43Z,ok
+2026-12-11T04:40:47Z,nextbike_ms:417916321,Bahnhof Nord  ,5,7,,1,1,12,2026-12-11T04:39:44Z,ok
+2026-12-11T04:40:47Z,nextbike_ms:417910879,Kantonsspital Graubünden,5,6,,1,1,12,2026-12-11T04:39:44Z,ok
+2026-12-11T04:40:47Z,nextbike_ms:596097507,Kurfirsten,8,0,,1,1,,2026-12-11T04:39:44Z,ok
+2026-12-11T04:40:47Z,nextbike_ms:611402808,Saluferstrasse,0,0,,1,1,,2026-12-11T04:39:44Z,ok
+2026-12-11T04:50:02Z,nextbike_ms:637502523,Giacomettistrasse Ost,8,0,,1,1,,2026-12-11T04:47:52Z,ok
+2026-12-11T04:53:24Z,nextbike_ms:417916321,Bahnhof Nord  ,6,6,,1,1,12,2026-12-11T04:51:55Z,ok
