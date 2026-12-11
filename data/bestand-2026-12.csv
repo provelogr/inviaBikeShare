@@ -2971,3 +2971,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-11T01:26:46Z,nextbike_ms:417913038,Stadthaus Chur,5,7,,1,1,10,2026-12-11T01:24:55Z,ok
 2026-12-11T01:32:19Z,nextbike_ms:417910879,Kantonsspital Graubünden,4,6,,1,1,12,2026-12-11T01:31:01Z,ok
 2026-12-11T01:32:19Z,nextbike_ms:541797442,Lacuna,9,0,,1,1,8,2026-12-11T01:31:01Z,ok
+2026-12-11T01:34:33Z,nextbike_ms:417913915,Obertor,4,3,,1,1,8,2026-12-11T01:33:01Z,ok
+2026-12-11T01:42:23Z,nextbike_ms:417910879,Kantonsspital Graubünden,5,6,,1,1,12,2026-12-11T01:41:12Z,ok
