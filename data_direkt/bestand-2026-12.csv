@@ -5642,3 +5642,6 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-12T04:11:51Z,417910879,Kantonsspital Graubünden,6,5,E:6,1,1,12,2026-12-12T04:11:53Z,ok
 2026-12-12T04:11:51Z,637502997,Richtstrasse,2,0,E:2,1,1,,2026-12-12T04:11:53Z,ok
 2026-12-12T04:23:03Z,417917076,Cadonaustrasse,5,0,E:2;V:3,1,1,6,2026-12-12T04:23:05Z,ok
+2026-12-12T04:33:07Z,478307351,Bahnhofplatz,1,13,E:1,1,1,16,2026-12-12T04:32:11Z,ok
+2026-12-12T04:36:28Z,478307351,Bahnhofplatz,0,13,,1,1,16,2026-12-12T04:36:16Z,ok
+2026-12-12T04:37:35Z,637502523,Giacomettistrasse Ost,9,0,E:5;V:4,1,1,,2026-12-12T04:37:18Z,ok
