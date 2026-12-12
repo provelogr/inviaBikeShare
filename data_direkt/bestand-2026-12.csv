@@ -5689,3 +5689,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-12T06:50:20Z,541797499,Ob a Damm,7,0,C:1;V:6,1,1,,2026-12-12T06:49:26Z,ok
 2026-12-12T06:52:31Z,417904746,FHGR Comercialstrasse,1,4,V:1,1,1,6,2026-12-12T06:52:30Z,ok
 2026-12-12T06:52:31Z,541797499,Ob a Damm,7,0,C:1;E:1;V:5,1,1,,2026-12-12T06:52:30Z,ok
+2026-12-12T06:53:37Z,541797499,Ob a Damm,8,0,C:1;E:1;V:6,1,1,,2026-12-12T06:53:32Z,ok
