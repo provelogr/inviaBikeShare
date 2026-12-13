@@ -6673,3 +6673,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-13T23:10:47Z,508827466,Sommeraustrasse,5,3,E:1;V:4,1,1,8,2026-12-13T23:10:10Z,ok
 2026-12-13T23:16:32Z,531180168,Haldenstein,11,6,E:5;V:6,1,1,6,2026-12-13T23:16:13Z,ok
 2026-12-13T23:21:07Z,611402552,Haldenstein Schule,12,0,C:1;E:9;V:2,1,1,,2026-12-13T23:20:17Z,ok
+2026-12-13T23:50:55Z,417910879,Kantonsspital Graubünden,0,9,,1,1,12,2026-12-13T23:50:49Z,ok
