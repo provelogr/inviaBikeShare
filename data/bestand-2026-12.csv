@@ -3260,3 +3260,15 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-13T21:13:14Z,nextbike_ms:417905945,Postplatz,1,11,,1,1,12,2026-12-13T21:05:07Z,ok
 2026-12-13T21:13:14Z,nextbike_ms:543355750,Pulvermühle,1,0,,1,1,,2026-12-13T21:05:07Z,ok
 2026-12-13T21:13:14Z,nextbike_ms:637503023,Rheinfelsstrasse,3,0,,1,1,,2026-12-13T21:05:07Z,ok
+2026-12-13T22:10:54Z,nextbike_ms:417916321,Bahnhof Nord  ,0,8,,1,1,12,2026-12-13T22:10:12Z,ok
+2026-12-13T22:10:54Z,nextbike_ms:417911802,Brambrüeschbahn,1,0,,1,1,,2026-12-13T22:10:12Z,ok
+2026-12-13T22:10:54Z,nextbike_ms:417917076,Cadonaustrasse,6,0,,1,1,6,2026-12-13T22:10:12Z,ok
+2026-12-13T22:10:54Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,1,7,,1,1,8,2026-12-13T22:10:12Z,ok
+2026-12-13T22:10:54Z,nextbike_ms:531179604,Giacomettistrasse,24,0,,1,1,,2026-12-13T22:10:12Z,ok
+2026-12-13T22:10:54Z,nextbike_ms:637502523,Giacomettistrasse Ost,19,0,,1,1,,2026-12-13T22:10:12Z,ok
+2026-12-13T22:10:54Z,nextbike_ms:596097211,Hof Masans,7,0,,1,1,,2026-12-13T22:10:12Z,ok
+2026-12-13T22:10:54Z,nextbike_ms:417915048,Karlihof,2,4,,1,1,8,2026-12-13T22:10:12Z,ok
+2026-12-13T22:10:54Z,nextbike_ms:416967588,Klinik Waldhaus,0,6,,1,1,6,2026-12-13T22:10:12Z,ok
+2026-12-13T22:10:54Z,nextbike_ms:417911350,Kreuzspital,2,4,,1,1,6,2026-12-13T22:10:12Z,ok
+2026-12-13T22:10:54Z,nextbike_ms:596097507,Kurfirsten,6,0,,1,1,,2026-12-13T22:10:12Z,ok
+2026-12-13T22:10:54Z,nextbike_ms:417912208,Obere Au,7,7,,1,1,12,2026-12-13T22:10:12Z,ok
