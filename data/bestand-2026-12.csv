@@ -3272,3 +3272,8 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-13T22:10:54Z,nextbike_ms:417911350,Kreuzspital,2,4,,1,1,6,2026-12-13T22:10:12Z,ok
 2026-12-13T22:10:54Z,nextbike_ms:596097507,Kurfirsten,6,0,,1,1,,2026-12-13T22:10:12Z,ok
 2026-12-13T22:10:54Z,nextbike_ms:417912208,Obere Au,7,7,,1,1,12,2026-12-13T22:10:12Z,ok
+2026-12-13T23:10:39Z,nextbike_ms:637502938,Bahnhof Chur West,1,0,,1,1,,2026-12-13T23:04:03Z,ok
+2026-12-13T23:10:39Z,nextbike_ms:508827429,Fontana Spital ,8,0,,1,1,8,2026-12-13T23:04:03Z,ok
+2026-12-13T23:10:39Z,nextbike_ms:417914652,Kantonsschule Plessur,1,7,,1,1,8,2026-12-13T23:04:03Z,ok
+2026-12-13T23:10:39Z,nextbike_ms:541797442,Lacuna,12,0,,1,1,8,2026-12-13T23:04:03Z,ok
+2026-12-13T23:10:39Z,nextbike_ms:508827466,Sommeraustrasse,5,3,,1,1,8,2026-12-13T23:04:03Z,ok
