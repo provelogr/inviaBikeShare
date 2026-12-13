@@ -3232,3 +3232,13 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-13T19:24:15Z,nextbike_ms:417905201,FHGR Pulvermühlestrasse,2,6,,1,1,8,2026-12-13T19:23:22Z,ok
 2026-12-13T19:28:35Z,nextbike_ms:478307351,Bahnhofplatz,0,13,,1,1,16,2026-12-13T19:26:25Z,ok
 2026-12-13T19:29:40Z,nextbike_ms:584262949,RhB Ringstrasse,1,0,,1,1,,2026-12-13T19:28:31Z,ok
+2026-12-13T19:31:52Z,nextbike_ms:417916321,Bahnhof Nord  ,0,6,,1,1,12,2026-12-13T19:30:32Z,ok
+2026-12-13T19:31:52Z,nextbike_ms:596097507,Kurfirsten,9,0,,1,1,,2026-12-13T19:30:32Z,ok
+2026-12-13T19:35:06Z,nextbike_ms:508827429,Fontana Spital ,7,0,,1,1,8,2026-12-13T19:33:36Z,ok
+2026-12-13T19:35:06Z,nextbike_ms:417905945,Postplatz,1,9,,1,1,12,2026-12-13T19:33:36Z,ok
+2026-12-13T19:39:25Z,nextbike_ms:417916321,Bahnhof Nord  ,0,8,,1,1,12,2026-12-13T19:37:39Z,ok
+2026-12-13T19:41:35Z,nextbike_ms:596097507,Kurfirsten,8,0,,1,1,,2026-12-13T19:39:38Z,ok
+2026-12-13T19:42:40Z,nextbike_ms:417916321,Bahnhof Nord  ,1,7,,1,1,12,2026-12-13T19:41:45Z,ok
+2026-12-13T19:42:40Z,nextbike_ms:417905945,Postplatz,1,10,,1,1,12,2026-12-13T19:41:45Z,ok
+2026-12-13T19:45:55Z,nextbike_ms:417916321,Bahnhof Nord  ,2,6,,1,1,12,2026-12-13T19:44:47Z,ok
+2026-12-13T19:45:55Z,nextbike_ms:417911802,Brambrüeschbahn,0,0,,1,1,,2026-12-13T19:44:47Z,ok
