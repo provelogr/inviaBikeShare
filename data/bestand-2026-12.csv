@@ -3242,3 +3242,8 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-13T19:42:40Z,nextbike_ms:417905945,Postplatz,1,10,,1,1,12,2026-12-13T19:41:45Z,ok
 2026-12-13T19:45:55Z,nextbike_ms:417916321,Bahnhof Nord  ,2,6,,1,1,12,2026-12-13T19:44:47Z,ok
 2026-12-13T19:45:55Z,nextbike_ms:417911802,Brambrüeschbahn,0,0,,1,1,,2026-12-13T19:44:47Z,ok
+2026-12-13T19:48:06Z,nextbike_ms:417914293,GBC,2,4,,1,1,6,2026-12-13T19:46:50Z,ok
+2026-12-13T19:48:06Z,nextbike_ms:417905945,Postplatz,2,10,,1,1,12,2026-12-13T19:46:50Z,ok
+2026-12-13T19:55:39Z,nextbike_ms:596097507,Kurfirsten,9,0,,1,1,,2026-12-13T19:53:55Z,ok
+2026-12-13T19:55:39Z,nextbike_ms:541797442,Lacuna,12,0,,1,1,8,2026-12-13T19:53:55Z,ok
+2026-12-13T19:57:49Z,nextbike_ms:417916321,Bahnhof Nord  ,1,7,,1,1,12,2026-12-13T19:57:00Z,ok
