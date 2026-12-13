@@ -6497,3 +6497,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-13T13:55:36Z,637503023,Rheinfelsstrasse,1,0,V:1,1,1,,2026-12-13T13:55:01Z,ok
 2026-12-13T14:01:12Z,543355971,Fortuna,2,0,E:1;V:1,1,1,,2026-12-13T14:01:08Z,ok
 2026-12-13T14:01:12Z,596097507,Kurfirsten,7,0,E:7,1,1,,2026-12-13T14:01:08Z,ok
+2026-12-13T14:20:13Z,531179983,EHL Passugg,2,2,E:2,1,1,6,2026-12-13T14:19:26Z,ok
