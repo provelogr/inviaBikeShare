@@ -3191,3 +3191,14 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-13T17:31:02Z,nextbike_ms:417905945,Postplatz,1,11,,1,1,12,2026-12-13T17:29:34Z,ok
 2026-12-13T17:33:11Z,nextbike_ms:543355845,Bahnhof Wiesental,0,8,,1,1,10,2026-12-13T17:31:37Z,ok
 2026-12-13T17:33:11Z,nextbike_ms:596097211,Hof Masans,3,0,,1,1,,2026-12-13T17:31:37Z,ok
+2026-12-13T17:35:23Z,nextbike_ms:596097211,Hof Masans,4,0,,1,1,,2026-12-13T17:33:41Z,ok
+2026-12-13T17:37:32Z,nextbike_ms:637502523,Giacomettistrasse Ost,15,0,,1,1,,2026-12-13T17:35:41Z,ok
+2026-12-13T17:37:32Z,nextbike_ms:596097211,Hof Masans,3,0,,1,1,,2026-12-13T17:35:41Z,ok
+2026-12-13T17:39:43Z,nextbike_ms:417910879,Kantonsspital Graubünden,1,9,,1,1,12,2026-12-13T17:37:42Z,ok
+2026-12-13T17:40:48Z,nextbike_ms:417913915,Obertor,0,4,,1,1,8,2026-12-13T17:39:44Z,ok
+2026-12-13T17:42:57Z,nextbike_ms:508827429,Fontana Spital ,6,0,,1,1,8,2026-12-13T17:41:48Z,ok
+2026-12-13T17:42:57Z,nextbike_ms:596097211,Hof Masans,6,0,,1,1,,2026-12-13T17:41:48Z,ok
+2026-12-13T17:42:57Z,nextbike_ms:596097121,Kornquader,2,0,,1,1,,2026-12-13T17:41:48Z,ok
+2026-12-13T17:45:07Z,nextbike_ms:417911802,Brambrüeschbahn,1,0,,1,1,,2026-12-13T17:43:48Z,ok
+2026-12-13T17:45:07Z,nextbike_ms:637502523,Giacomettistrasse Ost,16,0,,1,1,,2026-12-13T17:43:48Z,ok
+2026-12-13T17:47:16Z,nextbike_ms:596097507,Kurfirsten,8,0,,1,1,,2026-12-13T17:45:52Z,ok
