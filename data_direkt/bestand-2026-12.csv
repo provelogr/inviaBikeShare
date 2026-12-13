@@ -6262,3 +6262,6 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-13T02:24:34Z,417910879,Kantonsspital Graubünden,1,10,E:1,1,1,12,2026-12-13T02:23:41Z,ok
 2026-12-13T02:25:40Z,531179604,Giacomettistrasse,26,0,E:15;V:11,1,1,,2026-12-13T02:24:46Z,ok
 2026-12-13T02:25:40Z,417910879,Kantonsspital Graubünden,2,9,C:1;E:1,1,1,12,2026-12-13T02:24:46Z,ok
+2026-12-13T02:30:02Z,508827429,Fontana Spital ,6,0,E:4;V:2,1,1,8,2026-12-13T02:29:49Z,ok
+2026-12-13T02:32:15Z,543355971,Fortuna,0,0,,1,1,,2026-12-13T02:31:52Z,ok
+2026-12-13T02:35:30Z,637503023,Rheinfelsstrasse,3,0,E:2;V:1,1,1,,2026-12-13T02:34:54Z,ok
