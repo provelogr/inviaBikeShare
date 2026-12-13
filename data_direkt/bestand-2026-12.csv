@@ -6234,3 +6234,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-13T00:21:32Z,417913915,Obertor,2,3,E:2,1,1,8,2026-12-13T00:20:43Z,ok
 2026-12-13T00:27:00Z,543355750,Pulvermühle,3,0,E:2;V:1,1,1,,2026-12-13T00:26:45Z,ok
 2026-12-13T00:27:00Z,637503023,Rheinfelsstrasse,2,0,E:1;V:1,1,1,,2026-12-13T00:26:45Z,ok
+2026-12-13T00:34:36Z,531179604,Giacomettistrasse,24,0,E:14;V:10,1,1,,2026-12-13T00:33:55Z,ok
+2026-12-13T00:38:57Z,417911802,Brambrüeschbahn,1,0,V:1,1,1,,2026-12-13T00:38:00Z,ok
