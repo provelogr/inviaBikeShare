@@ -6674,3 +6674,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-13T23:16:32Z,531180168,Haldenstein,11,6,E:5;V:6,1,1,6,2026-12-13T23:16:13Z,ok
 2026-12-13T23:21:07Z,611402552,Haldenstein Schule,12,0,C:1;E:9;V:2,1,1,,2026-12-13T23:20:17Z,ok
 2026-12-13T23:50:55Z,417910879,Kantonsspital Graubünden,0,9,,1,1,12,2026-12-13T23:50:49Z,ok
+2026-12-14T00:03:42Z,417910879,Kantonsspital Graubünden,0,10,,1,1,12,2026-12-14T00:03:01Z,ok
+2026-12-14T00:06:01Z,611402854,Dorfplatz Malans,3,0,E:2;V:1,1,1,,2026-12-14T00:05:05Z,ok
