@@ -56,8 +56,7 @@ jobs:
           LETZTES=$START
           FOLGE=0
           while [ $(( $(date +%s) - START )) -lt "$DAUER" ]; do
-            # Quelle 1: Sammelfeed sharedmobility.ch (nur nextbike), Quelle 2: direkt bei nextbike, zum Vergleich
-            python3 logger/collect.py || true
+            # Abfrage direkt bei nextbike. Der Sammelfeed (data/) wird nicht mehr abgefragt, die Daten dort bleiben als Archiv.
             GBFS_URL="$DIREKT" NUR_GBFS_URL=1 DATA_DIR=data_direkt ID_PREFIX= python3 logger/collect.py || true
             # Kettenstart: Der Lauf stösst kurz vor seinem Ende den nächsten an. Der wartet dank «concurrency» auf das Ende
             # dieses Laufs und beginnt dann sofort. Damit hängt die Abdeckung nicht mehr am unpünktlichen Zeitplan von GitHub.
