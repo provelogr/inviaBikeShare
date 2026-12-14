@@ -6676,3 +6676,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-13T23:50:55Z,417910879,Kantonsspital Graubünden,0,9,,1,1,12,2026-12-13T23:50:49Z,ok
 2026-12-14T00:03:42Z,417910879,Kantonsspital Graubünden,0,10,,1,1,12,2026-12-14T00:03:01Z,ok
 2026-12-14T00:06:01Z,611402854,Dorfplatz Malans,3,0,E:2;V:1,1,1,,2026-12-14T00:05:05Z,ok
+2026-12-14T01:08:04Z,417911802,Brambrüeschbahn,3,0,C:1;E:1;V:1,1,1,,2026-12-14T01:07:06Z,ok
+2026-12-14T01:08:04Z,584263090,Forum Ried,13,0,E:13,1,1,,2026-12-14T01:07:06Z,ok
