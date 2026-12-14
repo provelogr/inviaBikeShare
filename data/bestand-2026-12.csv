@@ -3283,3 +3283,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-14T01:52:19Z,nextbike_ms:531180168,Haldenstein,11,6,,1,1,6,2026-12-14T01:50:48Z,ok
 2026-12-14T01:52:19Z,nextbike_ms:611402552,Haldenstein Schule,12,0,,1,1,,2026-12-14T01:50:48Z,ok
 2026-12-14T01:52:19Z,nextbike_ms:417910879,Kantonsspital Graubünden,0,10,,1,1,12,2026-12-14T01:50:48Z,ok
+2026-12-14T03:32:57Z,nextbike_ms:417917076,Cadonaustrasse,7,0,,1,1,6,2026-12-14T03:31:34Z,ok
+2026-12-14T03:32:57Z,nextbike_ms:541797442,Lacuna,11,0,,1,1,8,2026-12-14T03:31:34Z,ok
