@@ -7698,3 +7698,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-15T00:40:05Z,417913915,Obertor,1,2,E:1,1,1,8,2026-12-15T00:40:06Z,ok
 2026-12-15T00:47:18Z,611402854,Dorfplatz Malans,3,0,E:2;V:1,1,1,,2026-12-15T00:47:12Z,ok
 2026-12-15T00:57:38Z,584263090,Forum Ried,12,0,E:12,1,1,,2026-12-15T00:57:25Z,ok
+2026-12-15T01:27:32Z,417904746,FHGR Comercialstrasse,2,4,E:2,1,1,6,2026-12-15T01:26:53Z,ok
+2026-12-15T01:33:46Z,531179604,Giacomettistrasse,19,0,E:15;V:4,1,1,,2026-12-15T01:32:58Z,ok
