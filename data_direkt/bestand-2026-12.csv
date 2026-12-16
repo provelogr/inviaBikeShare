@@ -9077,3 +9077,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-16T02:20:30Z,417916321,Bahnhof Nord  ,16,0,E:13;V:3,1,1,12,2026-12-16T02:20:18Z,ok
 2026-12-16T02:26:44Z,637502938,Bahnhof Chur West,1,0,V:1,1,1,,2026-12-16T02:26:23Z,ok
 2026-12-16T02:33:57Z,531179604,Giacomettistrasse,10,0,E:5;V:5,1,1,,2026-12-16T02:33:29Z,ok
+2026-12-16T02:54:39Z,417916321,Bahnhof Nord  ,15,0,E:12;V:3,1,1,12,2026-12-16T02:53:49Z,ok
