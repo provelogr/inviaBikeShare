@@ -10507,3 +10507,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-17T01:56:48Z,596097507,Kurfirsten,7,0,E:5;V:2,1,1,,2026-12-17T01:56:28Z,ok
 2026-12-17T02:06:19Z,541797590,Calanda Felsberg,4,0,V:4,1,1,,2026-12-17T02:05:39Z,ok
 2026-12-17T02:08:25Z,541797590,Calanda Felsberg,3,0,V:3,1,1,,2026-12-17T02:07:37Z,ok
+2026-12-17T02:12:40Z,541797590,Calanda Felsberg,4,0,C:1;V:3,1,1,,2026-12-17T02:11:45Z,ok
+2026-12-17T02:22:10Z,417905201,FHGR Pulvermühlestrasse,3,5,E:2;V:1,1,1,8,2026-12-17T02:21:57Z,ok
