@@ -10496,3 +10496,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-16T23:50:56Z,541797442,Lacuna,7,1,E:3;V:4,1,1,8,2026-12-16T23:50:26Z,ok
 2026-12-16T23:58:21Z,584263265,Bahnhof Zizers,7,0,E:4;V:3,1,1,,2026-12-16T23:57:29Z,ok
 2026-12-17T00:01:31Z,417905945,Postplatz,10,2,E:9;V:1,1,1,12,2026-12-17T00:00:33Z,ok
+2026-12-17T00:20:34Z,541797442,Lacuna,8,0,E:4;V:4,1,1,8,2026-12-17T00:19:50Z,ok
