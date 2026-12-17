@@ -10515,3 +10515,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-17T03:34:52Z,417917076,Cadonaustrasse,7,0,E:5;V:2,1,1,6,2026-12-17T03:34:51Z,ok
 2026-12-17T03:34:52Z,596097121,Kornquader,5,0,C:1;E:2;V:2,1,1,,2026-12-17T03:34:51Z,ok
 2026-12-17T03:44:10Z,478307351,Bahnhofplatz,5,11,V:5,1,1,16,2026-12-17T03:44:00Z,ok
+2026-12-17T03:53:29Z,417912208,Obere Au,14,7,E:9;V:5,1,1,12,2026-12-17T03:53:09Z,ok
+2026-12-17T04:01:45Z,611402854,Dorfplatz Malans,2,0,E:1;V:1,1,1,,2026-12-17T04:01:16Z,ok
