@@ -13303,3 +13303,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-19T03:07:25Z,508827451,Bikewerkstatt Feschtland,5,0,E:4;V:1,1,1,4,2026-12-19T03:07:22Z,ok
 2026-12-19T03:07:25Z,531179604,Giacomettistrasse,19,0,E:14;V:5,1,1,,2026-12-19T03:07:22Z,ok
 2026-12-19T03:09:32Z,541797499,Ob a Damm,4,0,E:3;V:1,1,1,,2026-12-19T03:09:28Z,ok
+2026-12-19T03:25:19Z,417910879,Kantonsspital Graubünden,1,7,E:1,1,1,12,2026-12-19T03:24:41Z,ok
+2026-12-19T03:32:44Z,417910879,Kantonsspital Graubünden,0,7,,1,1,12,2026-12-19T03:31:46Z,ok
