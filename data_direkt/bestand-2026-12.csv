@@ -13316,3 +13316,7 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-19T04:46:15Z,637502938,Bahnhof Chur West,0,0,,1,1,,2026-12-19T04:46:02Z,ok
 2026-12-19T04:47:17Z,541797590,Calanda Felsberg,19,0,C:1;E:11;V:7,1,1,,2026-12-19T04:47:02Z,ok
 2026-12-19T04:47:17Z,417910879,Kantonsspital Graubünden,1,7,E:1,1,1,12,2026-12-19T04:47:02Z,ok
+2026-12-19T04:52:28Z,417916629,Bahnhof Süd,2,10,E:2,1,1,12,2026-12-19T04:52:09Z,ok
+2026-12-19T04:53:30Z,417905201,FHGR Pulvermühlestrasse,8,0,E:1;V:7,1,1,8,2026-12-19T04:53:09Z,ok
+2026-12-19T05:01:45Z,637503023,Rheinfelsstrasse,4,0,E:4,1,1,,2026-12-19T05:01:16Z,ok
+2026-12-19T05:02:47Z,417910879,Kantonsspital Graubünden,0,7,,1,1,12,2026-12-19T05:02:18Z,ok
