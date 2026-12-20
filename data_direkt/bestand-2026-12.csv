@@ -14111,3 +14111,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-20T20:06:38Z,417916321,Bahnhof Nord  ,2,8,E:1;V:1,1,1,12,2026-12-20T20:06:29Z,ok
 2026-12-20T20:09:46Z,637502997,Richtstrasse,4,0,E:3;V:1,1,1,,2026-12-20T20:09:27Z,ok
 2026-12-20T20:13:59Z,531179604,Giacomettistrasse,14,0,E:6;V:8,1,1,,2026-12-20T20:13:33Z,ok
+2026-12-20T20:22:22Z,596097507,Kurfirsten,5,0,E:5,1,1,,2026-12-20T20:21:42Z,ok
+2026-12-20T20:31:47Z,417910879,Kantonsspital Graubünden,2,6,E:2,1,1,12,2026-12-20T20:30:49Z,ok
