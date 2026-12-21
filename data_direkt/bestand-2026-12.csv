@@ -15281,3 +15281,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-21T23:22:57Z,543355895,Austrasse,10,2,E:7;V:3,1,1,12,2026-12-21T23:22:29Z,ok
 2026-12-21T23:22:57Z,417910879,Kantonsspital Graubünden,3,6,E:3,1,1,12,2026-12-21T23:22:29Z,ok
 2026-12-21T23:28:07Z,596097533,Kornplatz,1,0,E:1,1,1,,2026-12-21T23:27:33Z,ok
+2026-12-21T23:50:58Z,541797590,Calanda Felsberg,8,0,E:7;V:1,1,1,,2026-12-21T23:50:54Z,ok
+2026-12-21T23:53:01Z,541797590,Calanda Felsberg,9,0,E:7;V:2,1,1,,2026-12-21T23:52:56Z,ok
