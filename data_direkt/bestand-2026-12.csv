@@ -14150,3 +14150,6 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-20T23:44:41Z,543355845,Bahnhof Wiesental,7,2,E:4;V:3,1,1,10,2026-12-20T23:44:01Z,ok
 2026-12-20T23:44:41Z,584263287,Zizers Bild,1,0,C:1,1,1,,2026-12-20T23:44:01Z,ok
 2026-12-20T23:47:47Z,611402512,Turnhalle Zizers,9,0,E:8;V:1,1,1,,2026-12-20T23:47:04Z,ok
+2026-12-21T00:00:11Z,637502523,Giacomettistrasse Ost,7,0,E:3;V:4,1,1,,2026-12-20T23:59:15Z,ok
+2026-12-21T00:01:13Z,637502523,Giacomettistrasse Ost,6,0,E:2;V:4,1,1,,2026-12-21T00:00:16Z,ok
+2026-12-21T00:08:27Z,596097507,Kurfirsten,7,0,E:7,1,1,,2026-12-21T00:08:25Z,ok
