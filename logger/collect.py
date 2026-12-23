@@ -4,7 +4,8 @@
 Holt den aktuellen Bestand aller Stationen im Raum Chur - Landquart aus einem oeffentlichen GBFS-Feed
 und schreibt nur Aenderungen in CSV-Dateien (spart Platz, bleibt aber exakt):
 
-  data/bestand-JJJJ-MM.csv   eine Zeile pro Aenderung an einer Station
+  data/bestand-JJJJ-MM.csv   eine Zeile pro Aenderung an einer Station; am Monatsanfang zusaetzlich der Ausgangsbestand
+                             aller Stationen (damit jede Monatsdatei fuer sich auswertbar ist)
   data/lauf-JJJJ-MM.csv      etwa stuendlich eine Zeile (Lebenszeichen, damit Luecken erkennbar sind)
   data/stationen.csv         Stammdaten der Stationen (Name, Koordinaten, Kapazitaet)
   data/state.json            letzter bekannter Stand (fuer den Vergleich beim naechsten Lauf)
@@ -239,6 +240,13 @@ def main():
         os.remove(dpath)
     src, stations, status, codes = got
     known = state.get('stations', {})
+    month = now.strftime('%Y-%m')
+    bpath = os.path.join(DATA, 'bestand-%s.csv' % month)
+    lpath = os.path.join(DATA, 'lauf-%s.csv' % month)
+    # Erste Abfrage in einem neuen Monat: Es gibt noch keine Monatsdatei. Dann wird von JEDER Station der aktuelle
+    # Stand als Ausgangswert geschrieben, auch wenn er sich seit dem Vormonat nicht geaendert hat. Sonst fehlt
+    # der Auswertung pro Monatsdatei bei ruhigen Stationen der Anfangsbestand.
+    neuer_monat = not os.path.exists(bpath)
     rows, changes = [], 0
     for sid in sorted(stations, key=lambda k: stations[k]['name']):
         s = status.get(sid)
@@ -247,7 +255,7 @@ def main():
         else:
             cur = [s.get('num_bikes_available', ''), s.get('num_docks_available', ''), types_text(s, codes),
                    flag(s.get('is_renting')), flag(s.get('is_returning')), stations[sid]['capacity']]
-        if known.get(sid) == cur:
+        if known.get(sid) == cur and not neuer_monat:
             continue
         changes += 1
         known[sid] = cur
@@ -255,17 +263,16 @@ def main():
             rows.append([iso(now), sid, stations[sid]['name'], '', '', '', '', '', '', '', 'fehlt'])
         else:
             rows.append([iso(now), sid, stations[sid]['name']] + cur + [reported(s), 'ok'])
-    month = now.strftime('%Y-%m')
-    append_rows(os.path.join(DATA, 'bestand-%s.csv' % month),
+    append_rows(bpath,
                 ['abgefragt_utc', 'station_id', 'name', 'velos', 'freie_plaetze', 'typen', 'ausleihe_offen',
                  'rueckgabe_offen', 'kapazitaet', 'zuletzt_gemeldet_utc', 'status'], rows)
     last_hb = state.get('last_heartbeat')
     due = True
-    if last_hb:
+    if last_hb and os.path.exists(lpath):
         due = (now - datetime.datetime.strptime(last_hb, '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=datetime.timezone.utc)
                ) >= datetime.timedelta(minutes=HEARTBEAT_MIN)
     if due:
-        append_rows(os.path.join(DATA, 'lauf-%s.csv' % month), ['abgefragt_utc', 'quelle', 'stationen_im_gebiet', 'stationen_mit_status'],
+        append_rows(lpath, ['abgefragt_utc', 'quelle', 'stationen_im_gebiet', 'stationen_mit_status'],
                     [[iso(now), src, len(stations), len(status)]])
         state['last_heartbeat'] = iso(now)
     # Stammdaten nur schreiben, wenn sie sich geaendert haben
