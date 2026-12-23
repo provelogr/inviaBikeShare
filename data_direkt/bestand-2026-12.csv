@@ -16363,3 +16363,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-23T01:00:36Z,541797442,Lacuna,3,5,E:3,1,1,8,2026-12-23T00:59:46Z,ok
 2026-12-23T01:05:53Z,611402703,Pro Velo GR,1,0,E:1,1,1,,2026-12-23T01:05:50Z,ok
 2026-12-23T01:09:03Z,637502523,Giacomettistrasse Ost,11,0,E:6;V:5,1,1,,2026-12-23T01:08:54Z,ok
+2026-12-23T01:17:31Z,637503023,Rheinfelsstrasse,10,0,E:8;V:2,1,1,,2026-12-23T01:17:02Z,ok
