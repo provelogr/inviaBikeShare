@@ -17893,3 +17893,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-24T19:59:25Z,637503023,Rheinfelsstrasse,5,0,E:3;V:2,1,1,,2026-12-24T19:58:27Z,ok
 2026-12-24T20:09:51Z,543355895,Austrasse,8,4,E:5;V:3,1,1,12,2026-12-24T20:09:40Z,ok
 2026-12-24T20:14:02Z,417916629,Bahnhof Süd,7,4,E:5;V:2,1,1,12,2026-12-24T20:13:42Z,ok
+2026-12-24T20:30:44Z,543355895,Austrasse,9,3,E:6;V:3,1,1,12,2026-12-24T20:30:01Z,ok
