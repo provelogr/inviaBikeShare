@@ -17875,3 +17875,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-24T18:21:27Z,531179604,Giacomettistrasse,7,0,C:1;E:6,1,1,,2026-12-24T18:20:54Z,ok
 2026-12-24T18:22:29Z,541797590,Calanda Felsberg,7,0,E:5;V:2,1,1,,2026-12-24T18:21:54Z,ok
 2026-12-24T18:26:41Z,417905201,FHGR Pulvermühlestrasse,6,2,C:1;E:1;V:4,1,1,8,2026-12-24T18:25:59Z,ok
+2026-12-24T18:31:56Z,417913915,Obertor,0,7,,1,1,8,2026-12-24T18:31:04Z,ok
+2026-12-24T18:42:24Z,417913915,Obertor,0,8,,1,1,8,2026-12-24T18:42:16Z,ok
