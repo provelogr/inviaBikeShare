@@ -18458,3 +18458,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-26T11:37:48Z,531179604,Giacomettistrasse,4,0,C:1;E:3,1,1,,2026-12-26T11:36:56Z,ok
 2026-12-26T11:39:55Z,417911802,Brambrüeschbahn,2,0,E:2,1,1,,2026-12-26T11:39:57Z,ok
 2026-12-26T11:51:28Z,417913038,Stadthaus Chur,3,7,V:3,1,1,10,2026-12-26T11:51:08Z,ok
+2026-12-26T11:59:55Z,478307351,Bahnhofplatz,10,4,E:8;V:2,1,1,16,2026-12-26T11:59:17Z,ok
+2026-12-26T12:00:58Z,417913915,Obertor,2,6,E:2,1,1,8,2026-12-26T12:00:18Z,ok
