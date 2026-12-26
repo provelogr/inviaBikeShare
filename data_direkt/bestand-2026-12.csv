@@ -18340,3 +18340,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-26T05:57:20Z,637503023,Rheinfelsstrasse,8,0,E:6;V:2,1,1,,2026-12-26T05:56:23Z,ok
 2026-12-26T05:58:22Z,531179604,Giacomettistrasse,6,0,C:1;E:5,1,1,,2026-12-26T05:58:22Z,ok
 2026-12-26T06:00:26Z,543355750,Pulvermühle,13,0,E:10;V:3,1,1,,2026-12-26T06:00:21Z,ok
+2026-12-26T06:04:35Z,543355750,Pulvermühle,14,0,E:11;V:3,1,1,,2026-12-26T06:04:27Z,ok
+2026-12-26T06:05:39Z,417916321,Bahnhof Nord  ,3,8,E:3,1,1,12,2026-12-26T06:05:29Z,ok
