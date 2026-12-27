@@ -19310,3 +19310,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-27T19:12:56Z,417911802,Brambrüeschbahn,0,0,,1,1,,2026-12-27T19:12:00Z,ok
 2026-12-27T19:12:56Z,417915385,sinergia,5,7,E:5,1,1,8,2026-12-27T19:12:00Z,ok
 2026-12-27T19:13:58Z,543355971,Fortuna,5,0,C:1;E:2;V:2,1,1,,2026-12-27T19:13:01Z,ok
+2026-12-27T19:19:11Z,584262949,RhB Ringstrasse,3,0,E:1;V:2,1,1,,2026-12-27T19:19:08Z,ok
+2026-12-27T19:22:20Z,531179604,Giacomettistrasse,9,0,E:7;V:2,1,1,,2026-12-27T19:22:10Z,ok
