@@ -20213,3 +20213,6 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-28T23:58:36Z,584262919,Markplatz Landquart,0,0,,1,1,,2026-12-28T23:58:37Z,ok
 2026-12-29T00:13:13Z,584262919,Markplatz Landquart,2,0,E:2,1,1,,2026-12-29T00:12:52Z,ok
 2026-12-29T00:31:59Z,584262876,Bahnhof Landquart,0,0,,1,1,,2026-12-29T00:31:08Z,ok
+2026-12-29T00:45:36Z,584262919,Markplatz Landquart,3,0,E:3,1,1,,2026-12-29T00:45:21Z,ok
+2026-12-29T00:49:46Z,417916629,Bahnhof Süd,2,8,V:2,1,1,12,2026-12-29T00:49:28Z,ok
+2026-12-29T00:51:51Z,417916629,Bahnhof Süd,2,9,V:2,1,1,12,2026-12-29T00:51:27Z,ok
