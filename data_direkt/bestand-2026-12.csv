@@ -21004,3 +21004,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-30T00:03:00Z,543355750,Pulvermühle,4,0,E:4,1,1,,2026-12-30T00:02:25Z,ok
 2026-12-30T00:04:02Z,611402808,Saluferstrasse,2,0,E:2,1,1,,2026-12-30T00:03:25Z,ok
 2026-12-30T00:09:12Z,541797442,Lacuna,7,1,E:6;V:1,1,1,8,2026-12-30T00:08:28Z,ok
+2026-12-30T00:16:27Z,417910879,Kantonsspital Graubünden,3,9,E:3,1,1,12,2026-12-30T00:15:34Z,ok
+2026-12-30T00:17:29Z,417910879,Kantonsspital Graubünden,2,10,E:2,1,1,12,2026-12-30T00:16:37Z,ok
