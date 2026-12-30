@@ -21040,3 +21040,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-30T03:22:20Z,637503023,Rheinfelsstrasse,8,0,E:4;V:4,1,1,,2026-12-30T03:21:38Z,ok
 2026-12-30T03:22:20Z,637502997,Richtstrasse,3,0,E:2;V:1,1,1,,2026-12-30T03:21:38Z,ok
 2026-12-30T03:22:20Z,541797537,Turnhalle Felsberg,6,0,E:5;V:1,1,1,,2026-12-30T03:21:38Z,ok
+2026-12-30T03:44:02Z,417916629,Bahnhof Süd,0,12,,1,1,12,2026-12-30T03:43:54Z,ok
+2026-12-30T03:51:19Z,417912208,Obere Au,12,6,E:8;V:4,1,1,12,2026-12-30T03:51:02Z,ok
