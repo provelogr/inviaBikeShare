@@ -21806,3 +21806,7 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-31T05:04:35Z,417910879,Kantonsspital Graubünden,4,8,E:4,1,1,12,2026-12-31T05:04:31Z,ok
 2026-12-31T05:06:38Z,543355845,Bahnhof Wiesental,4,2,E:3;V:1,1,1,10,2026-12-31T05:06:30Z,ok
 2026-12-31T05:07:40Z,543355845,Bahnhof Wiesental,3,3,E:2;V:1,1,1,10,2026-12-31T05:07:33Z,ok
+2026-12-31T05:12:51Z,611402552,Haldenstein Schule,7,0,E:6;V:1,1,1,,2026-12-31T05:12:32Z,ok
+2026-12-31T05:13:53Z,416967588,Klinik Waldhaus,2,4,E:2,1,1,6,2026-12-31T05:13:36Z,ok
+2026-12-31T05:18:01Z,541797537,Turnhalle Felsberg,5,0,E:4;V:1,1,1,,2026-12-31T05:17:44Z,ok
+2026-12-31T05:21:07Z,637502938,Bahnhof Chur West,0,0,,1,1,,2026-12-31T05:20:45Z,ok
