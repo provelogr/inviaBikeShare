@@ -21747,3 +21747,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2026-12-31T00:59:42Z,543355845,Bahnhof Wiesental,4,3,E:3;V:1,1,1,10,2026-12-31T00:58:49Z,ok
 2026-12-31T01:06:00Z,543355845,Bahnhof Wiesental,6,1,E:5;V:1,1,1,10,2026-12-31T01:05:56Z,ok
 2026-12-31T01:06:00Z,611402854,Dorfplatz Malans,7,0,E:7,1,1,,2026-12-31T01:05:56Z,ok
+2026-12-31T01:18:38Z,584263090,Forum Ried,8,0,E:7;V:1,1,1,,2026-12-31T01:18:12Z,ok
