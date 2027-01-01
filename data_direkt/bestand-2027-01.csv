@@ -240,3 +240,6 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2027-01-01T09:06:07Z,531180168,Haldenstein,11,4,E:7;V:4,1,1,6,2027-01-01T09:05:37Z,ok
 2027-01-01T09:07:09Z,611402552,Haldenstein Schule,8,0,E:6;V:2,1,1,,2027-01-01T09:06:40Z,ok
 2027-01-01T09:08:12Z,611402552,Haldenstein Schule,6,0,E:4;V:2,1,1,,2027-01-01T09:07:40Z,ok
+2027-01-01T09:11:22Z,417910879,Kantonsspital Graubünden,6,5,E:5;V:1,1,1,12,2027-01-01T09:10:44Z,ok
+2027-01-01T09:12:26Z,417910879,Kantonsspital Graubünden,6,6,E:5;V:1,1,1,12,2027-01-01T09:11:45Z,ok
+2027-01-01T09:14:31Z,531179604,Giacomettistrasse,6,0,E:4;V:2,1,1,,2027-01-01T09:13:45Z,ok
