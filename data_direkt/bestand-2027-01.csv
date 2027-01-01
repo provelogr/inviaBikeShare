@@ -312,3 +312,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2027-01-01T12:47:19Z,584262973,Primarschule Landquart,3,0,E:3,1,1,,2027-01-01T12:47:19Z,ok
 2027-01-01T12:47:19Z,584262949,RhB Ringstrasse,5,0,E:2;V:3,1,1,,2027-01-01T12:47:19Z,ok
 2027-01-01T12:48:22Z,417916629,Bahnhof Süd,2,8,E:2,1,1,12,2027-01-01T12:48:19Z,ok
+2027-01-01T12:57:54Z,417916629,Bahnhof Süd,1,9,E:1,1,1,12,2027-01-01T12:57:29Z,ok
+2027-01-01T13:04:14Z,596097507,Kurfirsten,6,0,E:1;V:5,1,1,,2027-01-01T13:03:34Z,ok
