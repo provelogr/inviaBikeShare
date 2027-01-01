@@ -195,3 +195,6 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2027-01-01T05:11:43Z,417916321,Bahnhof Nord  ,1,9,E:1,1,1,12,2027-01-01T05:10:45Z,ok
 2027-01-01T05:11:43Z,611402552,Haldenstein Schule,6,0,E:5;V:1,1,1,,2027-01-01T05:10:45Z,ok
 2027-01-01T05:12:46Z,611402552,Haldenstein Schule,7,0,E:6;V:1,1,1,,2027-01-01T05:11:49Z,ok
+2027-01-01T05:13:49Z,417910879,Kantonsspital Graubünden,2,10,E:2,1,1,12,2027-01-01T05:13:51Z,ok
+2027-01-01T05:15:54Z,543355936,Bahnhof Felsberg,3,0,E:2;V:1,1,1,,2027-01-01T05:15:51Z,ok
+2027-01-01T05:19:03Z,541797590,Calanda Felsberg,9,0,E:8;V:1,1,1,,2027-01-01T05:18:55Z,ok
