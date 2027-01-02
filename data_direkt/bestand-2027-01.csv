@@ -653,3 +653,5 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2027-01-02T06:28:02Z,417910879,Kantonsspital Graubünden,7,5,E:6;V:1,1,1,12,2027-01-02T06:27:42Z,ok
 2027-01-02T06:33:14Z,478307351,Bahnhofplatz,5,8,E:4;V:1,1,1,16,2027-01-02T06:32:46Z,ok
 2027-01-02T06:35:19Z,417910879,Kantonsspital Graubünden,8,4,E:7;V:1,1,1,12,2027-01-02T06:34:49Z,ok
+2027-01-02T06:44:43Z,417910879,Kantonsspital Graubünden,7,4,E:6;V:1,1,1,12,2027-01-02T06:43:59Z,ok
+2027-01-02T06:46:48Z,478307351,Bahnhofplatz,6,7,E:5;V:1,1,1,16,2027-01-02T06:45:58Z,ok
