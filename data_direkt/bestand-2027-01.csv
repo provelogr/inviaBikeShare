@@ -615,3 +615,6 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2027-01-02T04:21:41Z,416967588,Klinik Waldhaus,3,1,E:3,1,1,6,2027-01-02T04:21:35Z,ok
 2027-01-02T04:22:44Z,416967588,Klinik Waldhaus,4,1,E:4,1,1,6,2027-01-02T04:22:38Z,ok
 2027-01-02T04:41:47Z,416967588,Klinik Waldhaus,5,1,E:5,1,1,6,2027-01-02T04:40:59Z,ok
+2027-01-02T04:48:10Z,416967588,Klinik Waldhaus,4,1,E:4,1,1,6,2027-01-02T04:48:02Z,ok
+2027-01-02T04:49:14Z,416967588,Klinik Waldhaus,5,1,E:5,1,1,6,2027-01-02T04:49:04Z,ok
+2027-01-02T04:53:27Z,541797537,Turnhalle Felsberg,8,0,E:6;V:2,1,1,,2027-01-02T04:53:11Z,ok
