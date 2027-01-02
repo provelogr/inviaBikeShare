@@ -572,3 +572,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2027-01-02T00:13:20Z,637502967,Böschenstrasse,4,0,E:4,1,1,,2027-01-02T00:12:33Z,ok
 2027-01-02T00:15:26Z,543355750,Pulvermühle,1,0,E:1,1,1,,2027-01-02T00:14:34Z,ok
 2027-01-02T00:17:31Z,417910879,Kantonsspital Graubünden,5,7,E:4;V:1,1,1,12,2027-01-02T00:16:36Z,ok
+2027-01-02T00:26:57Z,417910879,Kantonsspital Graubünden,6,6,E:5;V:1,1,1,12,2027-01-02T00:26:47Z,ok
