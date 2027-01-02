@@ -595,3 +595,4 @@ abgefragt_utc,station_id,name,velos,freie_plaetze,typen,ausleihe_offen,rueckgabe
 2027-01-02T02:22:22Z,416967588,Klinik Waldhaus,4,1,E:4,1,1,6,2027-01-02T02:21:37Z,ok
 2027-01-02T02:23:24Z,416967588,Klinik Waldhaus,3,1,E:3,1,1,6,2027-01-02T02:22:42Z,ok
 2027-01-02T02:26:30Z,416967588,Klinik Waldhaus,5,1,E:5,1,1,6,2027-01-02T02:25:44Z,ok
+2027-01-02T02:38:55Z,417910879,Kantonsspital Graubünden,5,6,E:4;V:1,1,1,12,2027-01-02T02:38:55Z,ok
